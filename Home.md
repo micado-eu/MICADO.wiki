@@ -1,1 +1,5 @@
-Welcome to the MICADO wiki!
+Welcome to the MICADO wiki! 
+
+This is to have a common repository for conventions regarding our communication and our collaboration. We have therefore created a page with [Communication Conventions](https://github.com/rosathoneick/MICADO/wiki/Communication-Conventions) we advise to look into and stick to in your communication, internal as well as external. The page [Collaboration Conventions](https://github.com/rosathoneick/MICADO/wiki/Collaboration-Conventions) refers to processes in place to help the integration of Social Sciences within the technical Development and vice versa. Additionally, we have implemented a [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary) with the most important definitions to be used for internal and external communication.
+
+These pages are just the fundaments of a Wiki and are set up to test out the functionality and see whether it helps our knowledge exchange and collaboration. Please contact the HCU team if you want to have editorial access/if you want to add content. Whenever creating a new page, please also add this page to the sidebar that will be used as a sorted index for this Wiki.
