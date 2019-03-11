@@ -8,4 +8,4 @@ A factor hampering transdiscinplinary is the **different terminology within SSH 
 
 Additionally, we have implemented a [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary) with the most important definitions to be used for internal and external communication.
 
-These pages are just the fundaments of a Wiki and are set up to test out the functionality and see whether it helps our knowledge exchange and collaboration. Whenever creating a new page, please also add this page to the sidebar that will be used as a sorted index for this Wiki.
+These pages are just the fundaments of a Wiki and are set up to test out the functionality and see whether it helps our knowledge exchange and collaboration. Whenever creating a new page, please also _add this page to the sidebar that will be used as a sorted index for this Wiki_.
