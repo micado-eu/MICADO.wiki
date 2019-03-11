@@ -1,4 +1,4 @@
-Welcome to the MICADO wiki! 
+## Welcome to the MICADO wiki! 
 
 This is to have a common repository for conventions regarding our communication and our collaboration. The content is yet to be contributed to by the partners, so please contact the HCU team if you want to add content/want editorial access.
 
