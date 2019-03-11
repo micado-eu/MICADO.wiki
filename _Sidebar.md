@@ -1,7 +1,7 @@
 [Home](https://github.com/rosathoneick/MICADO/wiki)
 
-- [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
+[Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
--- [Integration](https://github.com/rosathoneick/MICADO/wiki/Integration)
+- [Integration](https://github.com/rosathoneick/MICADO/wiki/Integration)
 
--- [Migration](https://github.com/rosathoneick/MICADO/wiki/Migration)
+- [Migration](https://github.com/rosathoneick/MICADO/wiki/Migration)
