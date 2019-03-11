@@ -1,5 +1,7 @@
 [Home](https://github.com/rosathoneick/MICADO/wiki)
 
+[Communication Conventions](https://github.com/rosathoneick/MICADO/wiki/Communication-Conventions)
+
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
 - [Co-Creation](https://github.com/rosathoneick/MICADO/wiki/Co-Creation)
