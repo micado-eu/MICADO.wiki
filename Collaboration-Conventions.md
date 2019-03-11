@@ -1,1 +1,3 @@
-cccc
+In order to ensure an active involvement of both SSH and STEM partners within all phases of the project, please involve the partners in all steps of your work. For example, we decided to always include developers in the co-creation sessions. Furthermore, we advise to consult with a social scientist when deciding on system architectures for the ICT solutions.
+
+Further decisions and workflows regarding the creation of _User Stories, Use Cases and the utilization of UML_ have to be developed within the next project months and the processes outlined here.
