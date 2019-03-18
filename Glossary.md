@@ -4,7 +4,7 @@
 It can be integrated with messaging application like Whatzup, Facebook messenger, Telegram, there are calle OUTPUT CHANNELS</p>
 </details>
 <details>
-<summary>#Dashboard</summary>
+<summary>Dashboard</summary>
 <p>A data dashboard is an information management tool that visually tracks, analyzes and displays key performance indicators</p>
 </details>
 
