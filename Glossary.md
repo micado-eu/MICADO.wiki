@@ -7,3 +7,7 @@ It can be integrated with messaging application like Whatzup, Facebook messenger
 `
 A data dashboard is an information management tool that visually tracks, analyzes and displays key performance indicators
 `
+<details>
+     <summary>Title 1</summary>
+     <p>Content 1 Content 1 Content 1 Content 1 Content 1</p>
+</details>
