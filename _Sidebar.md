@@ -2,7 +2,7 @@
 
 [Shared Project Vision](https://github.com/micado-eu/MICADO/wiki/shared-project-vision)
 
-- [Target groups](https://github.com/micado-eu/MICADO/wiki/Target-Groups)
+[Target groups](https://github.com/micado-eu/MICADO/wiki/Target-Groups)
 
 [Collaboration Conventions](https://github.com/rosathoneick/MICADO/wiki/Collaboration-Conventions)
 
