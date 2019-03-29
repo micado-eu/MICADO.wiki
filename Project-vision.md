@@ -1,1 +1,0 @@
-... here should be the big picture drawing and text definition (to be included when we have the nextcloud server space)
