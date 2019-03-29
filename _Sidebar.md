@@ -8,7 +8,7 @@
 
 [Communication Conventions](https://github.com/rosathoneick/MICADO/wiki/Communication-Conventions)
 
-[Techincal Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
+[Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
