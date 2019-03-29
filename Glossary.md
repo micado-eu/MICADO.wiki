@@ -1,7 +1,7 @@
 <details>
 <summary>Chatbot</summary>
-<p>a computer program designed to simulate conversation with human users, especially over the Internet.
-It can be integrated with messaging application like Whatzup, Facebook messenger, Telegram, there are calle OUTPUT CHANNELS</p>
+<p>A computer program designed to simulate conversation with human users, especially over the internet.
+It can be integrated with messaging application like Whatsapp, Facebook messenger, Telegram. These are called OUTPUT CHANNELS</p>
 </details>
 <details>
 <summary>Co-Creation</summary>
