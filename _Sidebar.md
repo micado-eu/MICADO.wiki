@@ -1,6 +1,6 @@
 [Home](https://github.com/rosathoneick/MICADO/wiki)
 
-[Project Vision](https://github.com/micado-eu/MICADO/wiki/Project-vision)
+[Shared Project Vision](https://github.com/micado-eu/MICADO/wiki/Project-vision)
 
 - [Target groups](https://github.com/micado-eu/MICADO/wiki/Target-Groups)
 
