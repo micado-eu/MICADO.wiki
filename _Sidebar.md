@@ -10,4 +10,6 @@
 
 [Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
 
+[Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
+
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
