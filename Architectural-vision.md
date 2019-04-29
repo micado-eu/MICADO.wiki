@@ -3,3 +3,4 @@ The approach the the project will use in designing the architecture of the _univ
 Adopting open source components through the usage of available API to build integration between them and exposing a unified user experience masking the complexity or the underlying infrastructure.
 
 The deployment approach will be done using a containerized solution empowering scalability and ease of deployment.
+
