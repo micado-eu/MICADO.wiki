@@ -35,7 +35,7 @@ It can be integrated with messaging application like Whatsapp, Facebook messenge
 <summary>ETL</summary>
 <p>ETL (Extract, Transform, Load) describes the process of loading data from one or more source system(s) and storing them in a destination system. The destination system represents the data in a different way than the source system(s), e.g. aggregated, transposed, integrated, etc.</p>
 <p>The ETL-process is usually executed at set time intervals (batch). However, depending on the source and destination systems, it is possible to implement a streaming approach.</p>
-### Extract
+<h3>Extract</h3>
 The ETL process begins with extracting data from a source system. To keep the load on the source system minimal, the data is loaded as-is and copied and stored in the same structure as the source. The data can be loaded from many sources, can be structured or unstructured and it's quality may vary. Data is usually not transformed or augmented in any way, although it is possible to store some metadata about the extraction process (such as a timestamp of the last successful load).
 There are roughly 3 approaches in extracting the data from a source system:
 * Full Load: each run, all data is copied over. This is the most simple way and least prone to errors, but is also the most resource intensive. Depending of the data volume and storage system of the source, this approach may or may not be feasible.
