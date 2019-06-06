@@ -59,8 +59,3 @@ Source technologies may include:
 <h3>Load</h3>
 The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
 </details>
-
-<details>
-<summary>Test Page</summary>
-<p>Here I write the definition of the above mentioned word.</p>
-</details>
