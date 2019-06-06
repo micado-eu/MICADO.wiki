@@ -13,3 +13,5 @@
 [Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
+
+[Test Page] (https://github.com/micado-eu/MICADO/wiki/this-is-the-title-of-a-test-page)
