@@ -4,7 +4,7 @@ If you are not part of the MICADO project or you have never heard of it, then yo
 
 The MICADO Wiki serves as a common repository for all kind of project-related data as well as for consortium-wide agreements regarding our joint work. It is an evolving and dynamic platform and has to be updated regularly throughout the project duration. The Wiki is thus not a finished product but rather an agile and growing space. 
 * On the one hand it is a place to find the most important **definitions, ideas and concepts** agreed upon during the project runtime, 
-* on the other hand information on communication and collaboration conventions the consortium agreed on sticking to can be found here. 
+* on the other hand information on **communication and collaboration conventions** the consortium agreed on sticking to can be found here. 
 It should thus be used and consulted actively by the whole consortium. The content is yet to be contributed to by the partners. **If you want editorial access, please create a GitHub account and contact CSI to be added to the MICADO repository.** 
 
 ### Why a Wiki?
