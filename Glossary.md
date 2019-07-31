@@ -1,3 +1,5 @@
+A factor hampering transdisciplinarity is the different terminology within SSH and STEM. Therefore the Wiki page Glossary was set up. On this page you will find information on a variety of terminology used both in Social Sciences and Technical Development - you will also find information on which terms not to use. Please read thoroughly, the page will be updated continuously.
+
 <details>
 <summary>Chatbot</summary>
 <p>A computer program designed to simulate conversation with human users, especially over the internet.
