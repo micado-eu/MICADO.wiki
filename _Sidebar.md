@@ -1,3 +1,4 @@
+# CONTENT
 [Home](https://github.com/rosathoneick/MICADO/wiki)
 
 [What is MICADO about, and whom does it target?](https://github.com/micado-eu/MICADO/wiki/What-is-MICADO-about,-and-whom-does-the-project-target%3F)
