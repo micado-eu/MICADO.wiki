@@ -3,11 +3,15 @@
 
 [What is MICADO about, and whom does it target?](https://github.com/micado-eu/MICADO/wiki/What-is-MICADO-about,-and-whom-does-the-project-target%3F)
 
+### Organizational
+
 [How do we collaborate?](https://github.com/micado-eu/MICADO/wiki/How-to-we-collaborate%3F)
 
 [Communication Conventions](https://github.com/rosathoneick/MICADO/wiki/Communication-Conventions)
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
+
+### Project Progress and Results
 
 [Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
