@@ -1,6 +1,11 @@
 ### Why this page?
-In transdisciplinary projects like MICADO, one major challenge is the communication, feedback and exchange between social sciences and IT. The cooperation of disciplines ensures that the ICT solutions developed throughout the project reflect the needs and expectations of the end-users. 
-* A factor supporting the collaboration, as outlined by [Net4Society](https://www.net4society.eu/files/Net4Society_D_3_3_FINAL_Factsheets_SSH_Integration.pdf) in their report on success stories in socio-economic sciences and humanities (SSH) integration, is **an active involvement of all partners from the beginning and throughout the project phases**. We will thus aim for integrating findings from Social Sciences within the Technical Development and vice versa. We will also invite colleagues from other disciplines to collaborate on our project work in order to establish mutual understanding and benefit from our diverse skill set.
-* A factor hampering transdisciplinarity is the **different terminology within SSH and STEM**. Therefore the Wiki page [Glossary](https://github.com/micado-eu/MICADO/wiki/Glossary) was set up. On this page you will find information on a variety of terminology used both in Social Sciences and Technical Development - you will also find information on which terms not to use. Please read thoroughly, the page will be updated continuously. 
+In transdisciplinary projects like MICADO, one major challenge is the communication, feedback and exchange between social sciences and IT. The cooperation of disciplines ensures that the ICT solutions developed throughout the project reflect the needs and expectations of the end-users. In order to integrate different working methods from both scientific fields, this page outlines the most important methodology and will be filled in by the respective WP leads.
 
-Further decisions and workflows regarding the creation of _User Stories, Use Cases and the utilization of UML_ have to be developed within the next project months and the processes outlined here.
+## Co-Creation Workshops (WP2)
+Summarize briefly: objective, target groups, workshop setup and methods, documentation
+
+## Convergence (WP3)
+Summarize briefly: objective, target groups, convergence workshop setup and methods, documentation (might lead up to WP4)
+
+## Technical Development (WP4)
+Summarize briefly: methodology like User Stories, Use Cases etc. methodology, procedures and documentation
