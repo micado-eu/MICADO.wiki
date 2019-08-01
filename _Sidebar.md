@@ -8,7 +8,7 @@
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
-[Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
+[?? Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
 
-[Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
+[?? Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
