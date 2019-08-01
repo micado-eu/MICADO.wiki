@@ -15,9 +15,12 @@
 
 [?? Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
-### Project Progress and Results
+### Project Progress and Dates
 
 [Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
 [Upcoming Dates](https://github.com/micado-eu/MICADO/wiki/Upcoming-Dates)
 
+### Main Project Results
+
+[Fundamentals (WP1)](https://github.com/micado-eu/MICADO/wiki/Fundamentals-(WP1))
