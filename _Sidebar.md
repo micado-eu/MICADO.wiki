@@ -11,13 +11,13 @@
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
+[?? Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
+
+[?? Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
+
 ### Project Progress and Results
 
 [Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
 [Upcoming Dates](https://github.com/micado-eu/MICADO/wiki/Upcoming-Dates)
-
-[?? Technical Development Plan](https://github.com/micado-eu/MICADO/wiki/Technical-Development-Plan)
-
-[?? Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
