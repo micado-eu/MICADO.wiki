@@ -15,7 +15,7 @@
 
 [?? Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
-### Project Progress and Dates
+### Progress and Dates
 
 [Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
