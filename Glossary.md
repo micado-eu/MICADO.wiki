@@ -9,12 +9,12 @@ It can be integrated with messaging application like Whatsapp, Facebook messenge
 <summary>Co-Creation</summary>
 <p>Co-creative methods can be briefly defined as a participatory and inductive approach that aims to stimulate collective creativity in order to jointly develop an idea, which could later turn into the actual development of a tool, policy or product. Ideally, the co-creative process consists of four phases: 1) the co-analysis of the problem, 2) the co-design of the solution, 3) the co-evaluation and 4) the co-implementation of the idea (Stembert 2017).
 Within the MICADO-project, the methodology was implemented in two phases. In a first phase, co-creative workshops focused on demands and needs on the four delineated MICADO-domains (education, employment, health and housing) and transversal themes. Workshops were held with a group of local stakeholders/civic society organisations and the following migrant categories:
-1	Refugees and asylum seekers,
-2	Female migrants only,
-3	Migrants that have already lived for longer than ten years in the immigrant country,
-4	Other migrants categories (gendered composition; EU and non-EU migrants (making sure the majority are non-EU migrants))
+(1)	Refugees and asylum seekers,
+(2)	Female migrants only,
+(3)	Migrants that have already lived for longer than ten years in the immigrant country,
+(4)	Other migrants categories (gendered composition; EU and non-EU migrants (making sure the majority are non-EU migrants))
 In the second phase, two workshops were organised in which a mixed group of migrants and a designer involved in the MICADO-project were brought together to discuss digital tool use concerning the four MICADO-domains, to provide feedback on existing digital solutions and to identify potential features to include in the MICADO-solution. 
-(Source: Stembert, N. (2017) Co-Creative Workshop Methodology Handbook. Rotterdam: U4IoT.)
+(_Source_: Stembert, N. (2017) Co-Creative Workshop Methodology Handbook. Rotterdam: U4IoT.)
 </p>
 </details>
 <details>
@@ -27,7 +27,7 @@ In the second phase, two workshops were organised in which a mixed group of migr
 </details>
 <details>
 <summary>Data saturation</summary>
-<p>This theoretical concept was introduced in Social Sciences through the ‘Grounded Theory’ methodology. While a conceptual discussion and explanation on this concept would be out of scope, there is one form on saturation that is important within the data collection phase of MICADO: data saturation, implying “ the amount of data (in the MICADO-context: number of interviews or workshops) that is needed until nothing new is apparent, or ‘informational redundancy’ is reached”. 
+<p>This theoretical concept was introduced in Social Sciences through the ‘Grounded Theory’ methodology. While a conceptual discussion and explanation on this concept would be out of scope, there is one form on saturation that is important within the data collection phase of MICADO: data saturation, implying **“the amount of data (in the MICADO-context: number of interviews or workshops) that is needed until nothing new is apparent, or ‘informational redundancy’ is reached”**. 
 In the MICADO-deliverable D2.1 we state that “data saturation is not yet reached” through the workshops and interviews that were done. The raised issues are illustrative for the MICADO-goals and further development of the MICADO-tool, highlighting the most common and crucial hindrances and opportunities. But they cannot be seen as conclusive and generalizable for the larger target population and different city settings. Further deepening of the results and the themes discussed in a scientific manner would then be needed. 
 (Source: Saunders et al (2018) Saturation in qualitative research: exploring its conceptualization and operationalization, Qual Quant 52: 1893-1907)
 </p>
