@@ -7,7 +7,15 @@ It can be integrated with messaging application like Whatsapp, Facebook messenge
 </details>
 <details>
 <summary>Co-Creation</summary>
-<p>definition of Co-Creation</p>
+<p>Co-creative methods can be briefly defined as a participatory and inductive approach that aims to stimulate collective creativity in order to jointly develop an idea, which could later turn into the actual development of a tool, policy or product. Ideally, the co-creative process consists of four phases: 1) the co-analysis of the problem, 2) the co-design of the solution, 3) the co-evaluation and 4) the co-implementation of the idea (Stembert 2017).
+Within the MICADO-project, the methodology was implemented in two phases. In a first phase, co-creative workshops focused on demands and needs on the four delineated MICADO-domains (education, employment, health and housing) and transversal themes. Workshops were held with a group of local stakeholders/civic society organisations and the following migrant categories:
+1	Refugees and asylum seekers,
+2	Female migrants only,
+3	Migrants that have already lived for longer than ten years in the immigrant country,
+4	Other migrants categories (gendered composition; EU and non-EU migrants (making sure the majority are non-EU migrants))
+In the second phase, two workshops were organised in which a mixed group of migrants and a designer involved in the MICADO-project were brought together to discuss digital tool use concerning the four MICADO-domains, to provide feedback on existing digital solutions and to identify potential features to include in the MICADO-solution. 
+(Source: Stembert, N. (2017) Co-Creative Workshop Methodology Handbook. Rotterdam: U4IoT.)
+</p>
 </details>
 <details>
 <summary>Dashboard</summary>
@@ -18,12 +26,48 @@ It can be integrated with messaging application like Whatsapp, Facebook messenge
 <p>definition of data lake</p>
 </details>
 <details>
+<summary>Data saturation</summary>
+<p>This theoretical concept was introduced in Social Sciences through the ‘Grounded Theory’ methodology. While a conceptual discussion and explanation on this concept would be out of scope, there is one form on saturation that is important within the data collection phase of MICADO: data saturation, implying “ the amount of data (in the MICADO-context: number of interviews or workshops) that is needed until nothing new is apparent, or ‘informational redundancy’ is reached”. 
+In the MICADO-deliverable D2.1 we state that “data saturation is not yet reached” through the workshops and interviews that were done. The raised issues are illustrative for the MICADO-goals and further development of the MICADO-tool, highlighting the most common and crucial hindrances and opportunities. But they cannot be seen as conclusive and generalizable for the larger target population and different city settings. Further deepening of the results and the themes discussed in a scientific manner would then be needed. 
+(Source: Saunders et al (2018) Saturation in qualitative research: exploring its conceptualization and operationalization, Qual Quant 52: 1893-1907)
+</p>
+</details>
+<details>
 <summary>Integration</summary>
-<p>definition of integration</p>
+<p>Integration, like migration, is a concept for which multiple definitions are to be found. We base ourselves on the definition applied by the International Organization for Migration: **“The two-way process of mutual adaptation between migrants and the societies in which they live, whereby migrants are incorporated into the social, economic, cultural and political life of the receiving community. It entails a set of joint responsibilities for migrants and communities, and incorporates other related notions such as social inclusion and social cohesion.”**
+_Note: Integration does not necessarily imply permanent residence. It does, however, imply consideration of the rights and obligations of migrants and societies of the countries of transit or destination, of access to different kinds of services and the labour market, and of identification and respect for a core set of values that bind migrants and receiving communities in a common purpose. In the refugee context, however, local integration as a durable solution would imply permanent residence as it refers to refugees’ “permanent settlement in a country of first asylum, and eventually being granted nationality of that country” (United Nations High Commissioner for Refugees, Master Glossary of Terms (2006), p. 14)._
+(_Source_: International Organization for Migration, Glossary on Migration, online available at https://publications.iom.int/system/files/pdf/iml_34_glossary.pdf) 
+</p>
+</details>
+<details>
+<summary>Local authorities</summary>
+<p>The local policymakers or policy-executive organizations involved in migrant integration in a MICADO-city context. 
+[More elaboration needed!]
+</p>
+</details>
+<details>
+<summary>Local Stakeholders</summary>
+<p>The local actors/organizations that are involved in migrant integration in the MICADO-city context and are not involved in policy-making or -executing, such as NGO’s. 
+[More elaboration needed!]
+</p>
 </details>
 <details>
 <summary>Migration</summary>
-<p>definition of migration</p>
+<p>Outside of general definitions of migration and migrant, such as those found in dictionaries, there exist various specific definitions of key migration-related terms, including in legal, administrative, research and statistical spheres. There is no universally agreed definition of migration or migrant, however, several definitions are widely accepted and have been developed in different settings. Technical definitions, concepts and categories of migrants and migration are necessarily informed by geographic, legal, political, methodological, temporal and other factors. For example, there are numerous ways in which migration events can be defined, including in relation to place of birth, citizenship, place of residence and duration of stay. This is important when it comes to quantifying and analysing the effects of migration and migrants. 
+We base ourselves on the definition applied by the International Organization for Migration: **“The movement of persons away from their place of usual residence, either across an international border or within a State.”**
+(_Sources_:  IOM (2017) ‘Migration and migrants: A global overview’, in IOM (2017) World Migration Report 2018, IOM: Geneva; and IOM, Glossary on Migration, online available at https://publications.iom.int/system/files/pdf/iml_34_glossary.pdf)
+</p>
+</details>
+<details>
+<summary>Migrant</summary>
+<p>An umbrella term, not defined under international law, reflecting the common lay understanding of **a person who moves away from his or her place of usual residence, whether within a country or across an international border, temporarily or permanently, and for a variety of reasons.** 
+The term includes a number of well-defined legal categories of people, such as migrant workers; persons whose particular types of movements are legally defined, such as smuggled migrants; as well as those whose status or means of movement are not specifically defined under international law, such as international students. 
+In the MICADO project, we define migrants as:
+•	1st generation migrants: migrants who were not born in the country of residence
+•	non-EU and EU-migrants (with a special focus on non-EU country nationals)
+In addition, we only focus on adults, thus migrants above 18 years old.
+(_Source_:  International Organization for Migration, Glossary on Migration, online available at https://publications.iom.int/system/files/pdf/iml_34_glossary.pdf)
+</p>
 </details>
 <details>
 <summary>Product</summary>
@@ -32,6 +76,12 @@ It can be integrated with messaging application like Whatsapp, Facebook messenge
 <details>
 <summary>Prototype</summary>
 <p>definition of prototype</p>
+</details>
+<details>
+<summary>Social Mobility</summary>
+<p>Social mobility, movement of individuals, families, or groups through a system of social hierarchy or stratification. If such mobility involves a change in position, especially in occupation, but no change in social class, it is called “horizontal mobility.” An example would be a person who moves from a managerial position in one company to a similar position in another. If, however, the move involves a change in social class, it is called “vertical mobility” and involves either “upward mobility” or “downward mobility.” An industrial worker who becomes a wealthy businessman moves upward in the class system; a landed aristocrat who loses everything in a revolution moves downward in the system.
+(_Source_: Encyclopedia Brittanica, https://www.britannica.com/topic/social-mobility)
+</p>
 </details>
 <details>
 <summary>ETL</summary>
