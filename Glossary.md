@@ -1,4 +1,4 @@
-A factor hampering transdisciplinarity is the different terminology within SSH and STEM. Therefore the Wiki page Glossary was set up. On this page you will find information on a variety of terminology used both in Social Sciences and Technical Development - you will also find information on which terms not to use. Please read thoroughly, the page will be updated continuously.
+A factor hampering transdisciplinarity is the different terminology within SSH and STEM. Therefore the Wiki page Glossary was set up. On this page you will find information on a variety of terminology used both in Social Sciences and Technical Development - you will also find information on which terms not to use. Please read thoroughly, the page will be updated continuously. _Note: Please translate each Term into the local language of your institution. No definition should be longer than 1 paragraph/5 sentences._
 
 <details>
 <summary>Chatbot</summary>
