@@ -126,3 +126,7 @@ The new legislation sets out that access to SIPROIMI’s integrated reception se
 <summary>International Protection</summary>
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
+<details>
+<summary>Subsidiary protection</summary>
+<p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
+</details>
