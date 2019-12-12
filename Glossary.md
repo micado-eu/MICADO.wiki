@@ -111,3 +111,9 @@ Source technologies may include:
 <h3>Load</h3>
 The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
 </details>
+<details>
+<summary>SPRAR</summary>
+<p>In the Italian context, the Protection system for asylum seekers and refugees (SPRAR) is realized by the network of Italian local actors that receive financial aid by the National Fund for asylum policies and services, thanks to which they can implement projects for an integrated reception.
+The Law no. 189 of 30 July 2002 institutionalized the PNA (National Asylum Programme) by setting up SPRAR, the Protection System for Asylum Seekers and Refugees. So-called “second reception”, it is established by the Department for Civil Liberties and Immigration of the Ministry of Interior and operated by ANCI (the National Association of Italian Municipalities).
+Any local project within the Protection System, under the provisions of integrated reception measures and besides supplying accommodation and meals, provides for social assistance activities to gain a better knowledge of the territory and access actually to local services (i.e. social and health assistance). In addition, activities are conceived to ease the learning of Italian, adult education, access to schools for minors subject to compulsory education, further legal guidance activities on the procedure for the recognition of international protection and on the duties and rights of the beneficiaries according to their status.</p>
+</details>
