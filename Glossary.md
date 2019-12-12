@@ -81,6 +81,9 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 <summary>Prototype</summary>
 <p>definition of prototype</p>
 </details>
+<summary>Residence Permit</summary>
+<p>Any authorization issued by the authorities of an EU State allowing a non-EU national to stay legally in its territory, in accordance with the provisions of Regulation 265/2010 amending the Convention Implementing the Schengen Agreements and Regulation 562/2006 as regards movement of persons with a long-stay visa</p>
+</details>
 <details>
 <summary>Social Mobility</summary>
 <p>Social mobility, movement of individuals, families, or groups through a system of social hierarchy or stratification. If such mobility involves a change in position, especially in occupation, but no change in social class, it is called “horizontal mobility.” An example would be a person who moves from a managerial position in one company to a similar position in another. If, however, the move involves a change in social class, it is called “vertical mobility” and involves either “upward mobility” or “downward mobility.” An industrial worker who becomes a wealthy businessman moves upward in the class system; a landed aristocrat who loses everything in a revolution moves downward in the system.
@@ -131,6 +134,3 @@ The new legislation sets out that access to SIPROIMI’s integrated reception se
 <p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
 </details>
 <details>
-<summary>Residence Permit</summary>
-<p>Any authorization issued by the authorities of an EU State allowing a non-EU national to stay legally in its territory, in accordance with the provisions of Regulation 265/2010 amending the Convention Implementing the Schengen Agreements and Regulation 562/2006 as regards movement of persons with a long-stay visa</p>
-</details>
