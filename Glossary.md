@@ -117,3 +117,8 @@ The transformed data is loaded into the target system. Depending on the needs of
 The Law no. 189 of 30 July 2002 institutionalized the PNA (National Asylum Programme) by setting up SPRAR, the Protection System for Asylum Seekers and Refugees. So-called “second reception”, it is established by the Department for Civil Liberties and Immigration of the Ministry of Interior and operated by ANCI (the National Association of Italian Municipalities).
 Any local project within the Protection System, under the provisions of integrated reception measures and besides supplying accommodation and meals, provides for social assistance activities to gain a better knowledge of the territory and access actually to local services (i.e. social and health assistance). In addition, activities are conceived to ease the learning of Italian, adult education, access to schools for minors subject to compulsory education, further legal guidance activities on the procedure for the recognition of international protection and on the duties and rights of the beneficiaries according to their status.</p>
 </details>
+<details>
+<summary>SIPROIMI</summary>
+<p>In 2018, SPRAR was renamed SIPROIMI – Protection System for Beneficiaries of International Protection and for Unaccompanied Foreign Minors (Decree-Law no. 113 of 4 October 2018, enacted as Law no. 132 of 1 December 2018).
+The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
+</details>
