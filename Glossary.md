@@ -92,6 +92,21 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 </p>
 </details>
 <details>
+<summary>SPRAR</summary>
+<p>In the Italian context, the Protection system for asylum seekers and refugees (SPRAR) is realized by the network of Italian local actors that receive financial aid by the National Fund for asylum policies and services, thanks to which they can implement projects for an integrated reception.
+The Law no. 189 of 30 July 2002 institutionalized the PNA (National Asylum Programme) by setting up SPRAR, the Protection System for Asylum Seekers and Refugees. So-called “second reception”, it is established by the Department for Civil Liberties and Immigration of the Ministry of Interior and operated by ANCI (the National Association of Italian Municipalities).
+Any local project within the Protection System, under the provisions of integrated reception measures and besides supplying accommodation and meals, provides for social assistance activities to gain a better knowledge of the territory and access actually to local services (i.e. social and health assistance). In addition, activities are conceived to ease the learning of Italian, adult education, access to schools for minors subject to compulsory education, further legal guidance activities on the procedure for the recognition of international protection and on the duties and rights of the beneficiaries according to their status.</p>
+</details>
+<details>
+<summary>SIPROIMI</summary>
+<p>In 2018, SPRAR was renamed SIPROIMI – Protection System for Beneficiaries of International Protection and for Unaccompanied Foreign Minors (Decree-Law no. 113 of 4 October 2018, enacted as Law no. 132 of 1 December 2018).
+The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
+</details>
+<details>
+<summary>Subsidiary protection</summary>
+<p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
+</details>
+<details>
 <summary>ETL</summary>
 <p>ETL (Extract, Transform, Load) describes the process of loading data from one or more source system(s) and storing them in a destination system. The destination system represents the data in a different way than the source system(s), e.g. aggregated, transposed, integrated, etc.</p>
 <p>The ETL-process is usually executed at set time intervals (batch). However, depending on the source and destination systems, it is possible to implement a streaming approach.</p>
@@ -119,19 +134,3 @@ Source technologies may include:
 <h3>Load</h3>
 The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
 </details>
-<details>
-<summary>SPRAR</summary>
-<p>In the Italian context, the Protection system for asylum seekers and refugees (SPRAR) is realized by the network of Italian local actors that receive financial aid by the National Fund for asylum policies and services, thanks to which they can implement projects for an integrated reception.
-The Law no. 189 of 30 July 2002 institutionalized the PNA (National Asylum Programme) by setting up SPRAR, the Protection System for Asylum Seekers and Refugees. So-called “second reception”, it is established by the Department for Civil Liberties and Immigration of the Ministry of Interior and operated by ANCI (the National Association of Italian Municipalities).
-Any local project within the Protection System, under the provisions of integrated reception measures and besides supplying accommodation and meals, provides for social assistance activities to gain a better knowledge of the territory and access actually to local services (i.e. social and health assistance). In addition, activities are conceived to ease the learning of Italian, adult education, access to schools for minors subject to compulsory education, further legal guidance activities on the procedure for the recognition of international protection and on the duties and rights of the beneficiaries according to their status.</p>
-</details>
-<details>
-<summary>SIPROIMI</summary>
-<p>In 2018, SPRAR was renamed SIPROIMI – Protection System for Beneficiaries of International Protection and for Unaccompanied Foreign Minors (Decree-Law no. 113 of 4 October 2018, enacted as Law no. 132 of 1 December 2018).
-The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
-</details>
-<details>
-<summary>Subsidiary protection</summary>
-<p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
-</details>
-
