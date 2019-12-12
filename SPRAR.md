@@ -1,4 +1,4 @@
-SPRAR (System of Protection for Refugees and Asylum Seekers)
+## SPRAR (System of Protection for Refugees and Asylum Seekers)
 
 In the Italian context, the Protection system for asylum seekers and refugees (SPRAR) is realized by the network of Italian local actors that receive financial aid by the National Fund for asylum policies and services, thanks to which they can implement projects for an integrated reception. 
 The Law no. 189 of 30 July 2002 institutionalized the PNA (National Asylum Programme) by setting up SPRAR, the Protection System for Asylum Seekers and Refugees. So-called “second reception”, it is established by the Department for Civil Liberties and Immigration of the Ministry of Interior and operated by ANCI (the National Association of Italian Municipalities).
