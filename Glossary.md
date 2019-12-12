@@ -40,6 +40,10 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </p>
 </details>
 <details>
+<summary>International Protection</summary>
+<p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
+</details>
+<details>
 <summary>Local authorities</summary>
 <p>The local policymakers or policy-executive organizations involved in migrant integration in a MICADO-city context. 
 [More elaboration needed!]
@@ -121,10 +125,6 @@ Any local project within the Protection System, under the provisions of integrat
 <summary>SIPROIMI</summary>
 <p>In 2018, SPRAR was renamed SIPROIMI – Protection System for Beneficiaries of International Protection and for Unaccompanied Foreign Minors (Decree-Law no. 113 of 4 October 2018, enacted as Law no. 132 of 1 December 2018).
 The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
-</details>
-<details>
-<summary>International Protection</summary>
-<p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
 <details>
 <summary>Subsidiary protection</summary>
