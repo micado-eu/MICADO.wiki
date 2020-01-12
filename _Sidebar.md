@@ -25,6 +25,6 @@
 
 ### Development - (WP4)
 [Frontend applications](https://github.com/micado-eu/MICADO/wiki/Frontend-applications)
-[Deployment in developmen environment](https://github.com/micado-eu/MICADO/wiki/Deployment-in-developmen-environment)
+[Deployment in developmen environment](https://github.com/micado-eu/MICADO/wiki/Deployment-in-development-environment)
 
 _... tbc later in the project_
