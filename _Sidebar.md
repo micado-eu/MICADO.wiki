@@ -24,6 +24,6 @@
 [Local User Demand and Co-Creation (WP2)](https://github.com/micado-eu/MICADO/wiki/Local-User-Demand-and-Co-Creation-(WP2))
 
 ### Development - (WP4)
-[Frontend applications]
+[Frontend applications](https://github.com/micado-eu/MICADO/wiki/Frontend-applications)
 [Deployment in developmen environment]
 _... tbc later in the project_
