@@ -1,1 +1,1 @@
-_Most recent version of the timeline/Gantt chart [can be found on the shared nextcoud server](https://micado.hcu-hamburg.de/nextcloud/s/6RZXp8ETXnNd9y9). Only accessible with password, contact project management.
+Most recent version of the timeline/Gantt chart [can be found on the shared nextcoud server](https://micado.hcu-hamburg.de/nextcloud/s/6RZXp8ETXnNd9y9). Only accessible with password, contact project management.
