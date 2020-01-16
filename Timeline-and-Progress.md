@@ -1,1 +1,1 @@
-_Fill in current version of timeline and indicate progress. Update on monthly basis._
+_Most recent version of the timeline/Gantt chart [can be found on the shared nextcoud server](https://micado.hcu-hamburg.de/nextcloud/s/6RZXp8ETXnNd9y9). Only accessible with password, contact project management.
