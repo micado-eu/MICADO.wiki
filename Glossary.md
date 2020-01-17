@@ -22,6 +22,10 @@ In the second phase, two workshops were organised in which a mixed group of migr
 </p>
 </details>
 <details>
+<summary>Country Report</summary>
+<p>...</p>
+</details>
+<details>
 <summary>Dashboard</summary>
 <p>A data dashboard is an information management tool that visually tracks, analyzes and displays key performance indicators</p>
 </details>
@@ -125,7 +129,9 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </details>
 <details>
 <summary>Logbook</summary>
-<p>The logbook for development compiles the results of the co-creative sessions, and data/solutions mapping in T2.2. into a source book for later IT development. For this, demands harvested in the previous workshops were compiled into a comprehensive document and shared within the MICADO partnership. The logbook also includes reflective analyses, expert interviews, and group discussions carried out with institutions, civil servants, and migrants. In order to compile this, a template was created that each local partner had to fill with information about the local, regional, and national differences and specificities that need to be considered during the development. Explicit attention was given to the differences in the domains the MICADO project aims to tackle and include in the tool. Based on this task, the Logbook for Development (comprising results of co-creative workshops in five partner cities / regions) was created that will be used for the rest of the project. (Source: Logbook, p. 5)</p>
+<p>The logbook for development compiles the results of the co-creative sessions and data/solutions mapping into a source book for later IT development. For this, demands harvested in the previous workshops were compiled into a comprehensive document and shared within the MICADO partnership. The logbook also includes reflective analyses, expert interviews, and group discussions carried out with institutions, civil servants, and migrants. In order to compile this, a template was created that each local partner had to fill with information about the local, regional, and national differences and specificities that need to be considered during the development. Explicit attention was given to the differences in the domains the MICADO project aims to tackle and include in the tool. Based on this task, the Logbook for Development (comprising results of co-creative workshops in five partner cities / regions) was created that will be used for the rest of the project. 
+
+The Logbook gathered the demands of migrants/refugees, Public Authorities, and Local Stakeholders. Most of them are requests shared by migrants from more than one city involved. Some issues were raised only in one of the workshops, nevertheless, they might prove useful for migrant integration also in a broader context. These demands were extracted from the country reports on the results of the co-creation and co-design workshops, and the interviews with the authorities and stakeholders. They are displayed according to the four main MICADO domains (Health, Housing, Labour, and Education), plus Participation, and the transversal ones. In each domain, demands were classified by their level of importance, following the concerns raised during the workshops and interviews: from issues of critical importance, through the important ones, to the ones desirable to include in the MICADO tool. A detailed description of the demands can be found in Deliverable 2.1 ‘Overview of existing solutions incl. data and Demand Analysis for MICADO key services’. (Source: Logbook, p. 5, 20)</p>
 </details>
 <details>
 <summary>Migration</summary>
@@ -142,7 +148,7 @@ In the MICADO project, we define migrants as:
 •	1st generation migrants: migrants who were not born in the country of residence
 •	non-EU and EU-migrants (with a special focus on non-EU country nationals)
 In addition, we only focus on adults, thus migrants above 18 years old.
-(_Source_:  International Organization for Migration, Glossary on Migration, online available at https://publications.iom.int/system/files/pdf/iml_34_glossary.pdf)
+(_Source_:  International Organization for Migration, Glossary on Migration, online available at https://publications.iom.int/system/files/pdf/iml_34_glossary.pdf) The composition of migrant populations in the four piloting cities of the MICADO project can be found in the Logbook for Development (T2.4).
 </p>
 </details>
 <details>
@@ -195,6 +201,11 @@ In addition, we only focus on adults, thus migrants above 18 years old.     • 
 <summary>Universal Solution</summary>
 <p>Also: generic solution visavis Local Solution...</p>
 </details>
+<details>
+<summary>User Personas</summary>
+<p>...</p>
+</details>
+
 <details>
 <summary>User Stories</summary>
 <p>...</p>
