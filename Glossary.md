@@ -26,11 +26,51 @@ In the second phase, two workshops were organised in which a mixed group of migr
 <p>definition of data lake</p>
 </details>
 <details>
+<summary>Data Protection</summary>
+<p>Given the often very precarious situation of most of the migrants, their migration history and the insecurities about the current situation, it is important to inform all respondents in all phases of the co-creative workshop on the course of the procedures, the goals and the contents. Starting from the early phase of the recruitment, respondents need to be informed about their continuous potential to cease their participation to the MICADO project. Respondents have to receive the information that all their names will be anonymized and replaced by pseudonyms. We will only collect contact information to facilitate the co-creative workshops (e.g., to know who is talking to whom during the workshops). Furthermore, explain the participants that the co-creative workshops are audio-taped for research-related reasons and these tapes will not be presented elsewhere. Finally, no information will be disclosed to local authorities or other parties. The data will be kept at the universities involved in the MICADO project and only be available for the researchers of the MICADO project. Each institution will produce its own pseudonymisation chart that contains information about the actor “behind” the pseudonym. This chart will be stored locally to be accessed only by password and not exchanged via the internet. Whenever interview or co-creation session  material will be exchanged via email within the consortium, pseudonymised translations to English will be produced. (Source: LEK, p. 20)</p>
+</details>
+<details>
 <summary>Data saturation</summary>
 <p>This theoretical concept was introduced in Social Sciences through the ‘Grounded Theory’ methodology. While a conceptual discussion and explanation on this concept would be out of scope, there is one form on saturation that is important within the data collection phase of MICADO: data saturation, implying **“the amount of data (in the MICADO-context: number of interviews or workshops) that is needed until nothing new is apparent, or ‘informational redundancy’ is reached”**. 
 In the MICADO-deliverable D2.1 we state that “data saturation is not yet reached” through the workshops and interviews that were done. The raised issues are illustrative for the MICADO-goals and further development of the MICADO-tool, highlighting the most common and crucial hindrances and opportunities. But they cannot be seen as conclusive and generalizable for the larger target population and different city settings. Further deepening of the results and the themes discussed in a scientific manner would then be needed. 
 (Source: Saunders et al (2018) Saturation in qualitative research: exploring its conceptualization and operationalization, Qual Quant 52: 1893-1907)
 </p>
+</details>
+<details>
+<summary>Demand Analysis</summary>
+<p>...</p>
+</details>
+<details>
+<summary>Domain</summary>
+<p>...</p>
+</details>
+<details>
+<summary>ETL</summary>
+<p>ETL (Extract, Transform, Load) describes the process of loading data from one or more source system(s) and storing them in a destination system. The destination system represents the data in a different way than the source system(s), e.g. aggregated, transposed, integrated, etc.</p>
+<p>The ETL-process is usually executed at set time intervals (batch). However, depending on the source and destination systems, it is possible to implement a streaming approach.</p>
+<h3>Extract</h3>
+<p>The ETL process begins with extracting data from a source system. To keep the load on the source system minimal, the data is loaded as-is and copied and stored in the same structure as the source. The data can be loaded from many sources, can be structured or unstructured and it's quality may vary. Data is usually not transformed or augmented in any way, although it is possible to store some metadata about the extraction process (such as a timestamp of the last successful load).</p>
+There are roughly 3 approaches in extracting the data from a source system:
+* Full Load: each run, all data is copied over. This is the most simple way and least prone to errors, but is also the most resource intensive. Depending of the data volume and storage system of the source, this approach may or may not be feasible.
+* Change Data Capture: each run, only new or changed records are loaded. This greatly reduces the data that needs to be copied over each run, but adds complexity to the extraction process. The source system also needs to support this, either by having a "change or insert timestamp" on each record or by using a storage system that provides this functionality (e.g. some RDBMS).
+* Streaming: with this approach, instead of running the extraction at set time intervals, the changes are sent to the destination system as they happen in the source. This has the advantage thath the load is spread out over time instead of having a "spike" at a certain time. But, again, this adds complexity and the source system needs to support this (e.g. by supporting a message queue).
+Source technologies may include:
+* Relational databases
+* Webservices (SOAP, REST, ...)
+* Message queues (Kafka, RabbitMQ, ...)
+* File systems (FTP, HDFS, S3, ...) containing flatfiles (CSV, ...) or binary storage formats (ORC, Parquet, ...)
+<p>As noted, this stage greatly depends on the capabilities of and technologies used by the source system. As such, the extraction system needs to be flexible enough to be able to cope with these heterogenous source technologies and data formats.</p>
+<h3>Transform</h3>
+<p>In this stage, a set of rules and functions are applied to the source data to convert it to another structure for the destination system to consume. These functions include the following:</p>
+* Select which data is loaded into the destination system, by selecting only certain columns or filtering the records 
+* Validating, correcting, flagging or removing incorrect or incomplete data (data cleansing)
+* Joining data from multiple source systems
+* Translating values, e.g. from code values to descriptions or aligning codes from multiple systems
+* Calculation values
+* Aggregating data
+* Transposing data
+<h3>Load</h3>
+The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
 </details>
 <details>
 <summary>Integration</summary>
@@ -44,16 +84,32 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
 <details>
+<summary>Journey Mapping</summary>
+<p>...</p>
+</details>
+<details>
 <summary>Local authorities</summary>
 <p>The local policymakers or policy-executive organizations involved in migrant integration in a MICADO-city context. 
 [More elaboration needed!]
 </p>
 </details>
 <details>
+<summary>Local Exploration Kit</summary>
+<p>...</p>
+</details>
+<details>
+<summary>Local Solution</summary>
+<p>vis a vis Universal/Generic Solution..</p>
+</details>
+<details>
 <summary>Local Stakeholders</summary>
 <p>The local actors/organizations that are involved in migrant integration in the MICADO-city context and are not involved in policy-making or -executing, such as NGO’s. 
 [More elaboration needed!]
 </p>
+</details>
+<details>
+<summary>Local Uptake</summary>
+<p>...</p>
 </details>
 <details>
 <summary>Migration</summary>
@@ -107,30 +163,15 @@ The new legislation sets out that access to SIPROIMI’s integrated reception se
 <p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
 </details>
 <details>
-<summary>ETL</summary>
-<p>ETL (Extract, Transform, Load) describes the process of loading data from one or more source system(s) and storing them in a destination system. The destination system represents the data in a different way than the source system(s), e.g. aggregated, transposed, integrated, etc.</p>
-<p>The ETL-process is usually executed at set time intervals (batch). However, depending on the source and destination systems, it is possible to implement a streaming approach.</p>
-<h3>Extract</h3>
-<p>The ETL process begins with extracting data from a source system. To keep the load on the source system minimal, the data is loaded as-is and copied and stored in the same structure as the source. The data can be loaded from many sources, can be structured or unstructured and it's quality may vary. Data is usually not transformed or augmented in any way, although it is possible to store some metadata about the extraction process (such as a timestamp of the last successful load).</p>
-There are roughly 3 approaches in extracting the data from a source system:
-* Full Load: each run, all data is copied over. This is the most simple way and least prone to errors, but is also the most resource intensive. Depending of the data volume and storage system of the source, this approach may or may not be feasible.
-* Change Data Capture: each run, only new or changed records are loaded. This greatly reduces the data that needs to be copied over each run, but adds complexity to the extraction process. The source system also needs to support this, either by having a "change or insert timestamp" on each record or by using a storage system that provides this functionality (e.g. some RDBMS).
-* Streaming: with this approach, instead of running the extraction at set time intervals, the changes are sent to the destination system as they happen in the source. This has the advantage thath the load is spread out over time instead of having a "spike" at a certain time. But, again, this adds complexity and the source system needs to support this (e.g. by supporting a message queue).
-Source technologies may include:
-* Relational databases
-* Webservices (SOAP, REST, ...)
-* Message queues (Kafka, RabbitMQ, ...)
-* File systems (FTP, HDFS, S3, ...) containing flatfiles (CSV, ...) or binary storage formats (ORC, Parquet, ...)
-<p>As noted, this stage greatly depends on the capabilities of and technologies used by the source system. As such, the extraction system needs to be flexible enough to be able to cope with these heterogenous source technologies and data formats.</p>
-<h3>Transform</h3>
-<p>In this stage, a set of rules and functions are applied to the source data to convert it to another structure for the destination system to consume. These functions include the following:</p>
-* Select which data is loaded into the destination system, by selecting only certain columns or filtering the records 
-* Validating, correcting, flagging or removing incorrect or incomplete data (data cleansing)
-* Joining data from multiple source systems
-* Translating values, e.g. from code values to descriptions or aligning codes from multiple systems
-* Calculation values
-* Aggregating data
-* Transposing data
-<h3>Load</h3>
-The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
+<summary>Target Groups</summary>
+<p>Stakeholders?target groups of the MICADO project: migrants, local stakeholders and authorities. 
+In the MICADO project, we define migrants as:
+    • 1st generation migrants: migrants who were not born in the country of residence
+    • non-EU and EU-migrants (with a special focus on non-EU country nationals)
+In addition, we only focus on adults, thus migrants above 18 years old.     • Local authorities (part of the consortium, five interviews per city);
+    • Local stakeholders involved in the MICADO project (one co-creation workshop per city of approx. six-eight respondents)....</p>
+</details>
+<details>
+<summary>Universal Solution</summary>
+<p>Also: generic solution visavis Local Solution...</p>
 </details>
