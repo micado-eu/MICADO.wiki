@@ -5,7 +5,7 @@
 
 ### Organizational
 
-[How do we collaborate?](https://github.com/micado-eu/MICADO/wiki/How-to-we-collaborate%3F)
+[How do we collaborate?](https://github.com/micado-eu/MICADO/wiki/How-do-we-collaborate%3F)
 
 [Communication Conventions](https://github.com/rosathoneick/MICADO/wiki/Communication-Conventions)
 
