@@ -48,7 +48,10 @@ In the MICADO-deliverable D2.1 we state that “data saturation is not yet reach
 </details>
 <details>
 <summary>Demand Analysis</summary>
-<p>...</p>
+<p>In each MICADO-city (Antwerp, Bologna, Hamburg and Madrid) five workshops were held with migrants (first generation non-EU and EU migrants, with a special focus on non-EU country nationals) and a group of local stakeholders, and several interviews were done with local authorities between June and September 2019 to 
+specify local demands and needs in regard to migrant integration in these cities. The output of these workshops and interviews was collected in the template "Country Report" by each of the four piloting cities, and is described in the Demand Analysis as part of D2.1 "Overview of existing solutions incl. data and Demand Analysis for MICADO key services". The document discusses first general information such as the sociodemographic char
+acteristics of the participants and methodological remarks, and then described local stakeholders and authorities’ views on migrant integration. The last and largest part describes the thematic analysis of the data generated according the MICADO-domains (health, housing, education and employment) as well as transversal themes (Source: xx, p. 81).
+</p>
 </details>
 <details>
 <summary>Digital Literacy</summary>
@@ -58,7 +61,7 @@ Local stakeholders in Bologna and Antwerp pointed out that the barriers to acces
 </details>
 <details>
 <summary>Domain</summary>
-<p>...</p>
+<p>The term domain is used within the MICADO project to refer to the four main thematic fields that had been identified as key areas within migrant integration. These domains have been outlined in the Grant Agreement and concern: Education, Health, Housing and Labour. During the first year of the project, these topics were extended to participation and other transversal themes, such as language and legal status. These added terms do not fit in any of the thematic domains, but rather influence and are affected by processes within these domains.</p>
 </details>
 <details>
 <summary>ETL</summary>
@@ -124,7 +127,7 @@ The Logbook for Development (T2.4) offers a basic classification of legal status
 </details>
 <details>
 <summary>Local Exploration Kit</summary>
-<p>...</p>
+<p>The  local  exploration  kit  created a  substantial  common  methodological  framework  for conducting local stakeholder workshops in all partner cities/regions. The document compiled the facilitation  guidelines and training materials incl. a generic workshop design, templates, question sets, etc., which were used to carry out  the analysis of demands and needs of the distinct groups of stakeholders of the MICADO project (migrants, civil society organisations and authorities) of the four main domains (i.e., labour, housing, health and education) and an analysis of transversal themes (e.g., language, leisure/participation social activities). We set out the  methodological guidelines for the co-creative workshop sessions that were conducted  in  the  four  pilot  cities  of  the  MICADO  project:  Antwerp,  Bologna,  Hamburg  and Madrid. The aims of these co-creative workshops were: 1) to get a better understanding of the requirements for the MICADO digital solution, 2) to ensure durability and the actual use of the solution, 3) to get insights in the perceived needs of migrants newly arriving in these four cities, 4) to avoid cultural misinterpretations during the development of the app and 5) to distinguish between local specifics as well as generic requests (Source: Overview of existing solutions incl. data and Demand Analysis for MICADO key services, p. 7)</p>
 </details>
 <details>
 <summary>Local Solution</summary>
