@@ -118,7 +118,6 @@ The Logbook for Development (T2.4) offers a basic classification of legal status
 <details>
 <summary>Local authorities</summary>
 <p>The local policymakers or policy-executive organizations involved in migrant integration in a MICADO-city context. 
-[More elaboration needed!]
 </p>
 </details>
 <details>
