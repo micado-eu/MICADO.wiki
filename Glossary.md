@@ -1,6 +1,10 @@
 A factor hampering transdisciplinarity is the different terminology within SSH and STEM. Therefore the Wiki page Glossary was set up. On this page you will find information on a variety of terminology used both in Social Sciences and Technical Development - you will also find information on which terms not to use. Please read thoroughly, the page will be updated continuously. _Note: Please translate each Term into the local language of your institution. No definition should be longer than 1 paragraph/5 sentences._
 
 <details>
+<summary>Advisory Board</summary>
+<p>...</p>
+</details>
+<details>
 <summary>Chatbot</summary>
 <p>A computer program designed to simulate conversation with human users, especially over the internet.
 It can be integrated with messaging application like Whatsapp, Facebook messenger, Telegram. These are called OUTPUT CHANNELS</p>
@@ -88,10 +92,18 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 <p>...</p>
 </details>
 <details>
+<summary>Legal Status</summary>
+<p>...</p>
+</details>
+<details>
 <summary>Local authorities</summary>
 <p>The local policymakers or policy-executive organizations involved in migrant integration in a MICADO-city context. 
 [More elaboration needed!]
 </p>
+</details>
+<details>
+<summary>Local Expert and Stakeholder Committee (LESC)</summary>
+<p>...</p>
 </details>
 <details>
 <summary>Local Exploration Kit</summary>
@@ -110,6 +122,10 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 <details>
 <summary>Local Uptake</summary>
 <p>...</p>
+</details>
+<details>
+<summary>Logbook</summary>
+<p>The logbook for development compiles the results of the co-creative sessions, and data/solutions mapping in T2.2. into a source book for later IT development. For this, demands harvested in the previous workshops were compiled into a comprehensive document and shared within the MICADO partnership. The logbook also includes reflective analyses, expert interviews, and group discussions carried out with institutions, civil servants, and migrants. In order to compile this, a template was created that each local partner had to fill with information about the local, regional, and national differences and specificities that need to be considered during the development. Explicit attention was given to the differences in the domains the MICADO project aims to tackle and include in the tool. Based on this task, the Logbook for Development (comprising results of co-creative workshops in five partner cities / regions) was created that will be used for the rest of the project. (Source: Logbook, p. 5)</p>
 </details>
 <details>
 <summary>Migration</summary>
@@ -159,6 +175,10 @@ Any local project within the Protection System, under the provisions of integrat
 The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
 </details>
 <details>
+<summary>Stigmatisation</summary>
+<p>An unsolved question is: what term to use when describing the migrant population? The terms migrant, refugee, asylum seeker, newcomer, foreigner, foreign-born are sometimes used interchangeably, although they describe different groups of people. The necessity to maintain a critical awareness with regard to these categories, terms and concepts, was already raised in the Deliverable D1.2 (pp. 35-38), as “they are created and do not simply represent the world, but reconstruct and reinforce it, also through the iterative relation between academia, policy- making and public opinion.” On top of that, what was mentioned by several participants is the danger of stigmatization. The term “migrant” might not fit everyone, or people might not feel addressed by it. Thus, the term “newcomer/arrivals” could be a better alternative. However, it limits the target to those whose arrival is fairly recent (e.g. last two years) and some of the potential users of MICADO tool are to be encountered also among the more settled migrants. This issue needs to be resolved in the convergence sessions. (Source: Logbook, p. 87)</p>
+</details>
+<details>
 <summary>Subsidiary protection</summary>
 <p>Subsidiary protection is defined by the Directive 2004/83/EC and is recognized to third country nationals or stateless persons who do not qualify as refugees but who have well-founded reasons to believe that, if returning to their countries of origin, or in case of stateless persons, if returning to the country of habitual residence, they would run the actual risk of undergoing serious damage and are thus unable or unwilling, owing to such risk, to avail themselves of the protection of that country. Serious damage means: death sentence or execution, torture or other forms of sentence, inhuman or demeaning treatment, serious and personal death threat or threat for a civil deriving from indiscriminate violence in a situation of domestic or international armed conflict</p>
 </details>
@@ -174,4 +194,8 @@ In addition, we only focus on adults, thus migrants above 18 years old.     • 
 <details>
 <summary>Universal Solution</summary>
 <p>Also: generic solution visavis Local Solution...</p>
+</details>
+<details>
+<summary>User Stories</summary>
+<p>...</p>
 </details>
