@@ -50,7 +50,7 @@ In the MICADO-deliverable D2.1 we state that “data saturation is not yet reach
 <summary>Demand Analysis</summary>
 <p>In each MICADO-city (Antwerp, Bologna, Hamburg and Madrid) five workshops were held with migrants (first generation non-EU and EU migrants, with a special focus on non-EU country nationals) and a group of local stakeholders, and several interviews were done with local authorities between June and September 2019 to 
 specify local demands and needs in regard to migrant integration in these cities. The output of these workshops and interviews was collected in the template "Country Report" by each of the four piloting cities, and is described in the Demand Analysis as part of D2.1 "Overview of existing solutions incl. data and Demand Analysis for MICADO key services". The document discusses first general information such as the sociodemographic char
-acteristics of the participants and methodological remarks, and then described local stakeholders and authorities’ views on migrant integration. The last and largest part describes the thematic analysis of the data generated according the MICADO-domains (health, housing, education and employment) as well as transversal themes (Source: xx, p. 81).
+acteristics of the participants and methodological remarks, and then described local stakeholders and authorities’ views on migrant integration. The last and largest part describes the thematic analysis of the data generated according the MICADO-domains (health, housing, education and employment) as well as transversal themes (Source: Overview of existing solutions incl. data and Demand Analysis for MICADO key services, p. 81).
 </p>
 </details>
 <details>
