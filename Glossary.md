@@ -97,7 +97,12 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </details>
 <details>
 <summary>Legal Status</summary>
-<p>...</p>
+<p>The main barrier to integration and the one that hinders to a great degree the access to services related to all MICADO domains is the legal status of the migrant. Dependent on the type of residence permit (long-term vs. temporary; work vs. study; individual vs. family; etc.) the newcomer will be entitled to different services and thus he or she will search for different types of information.
+According to a different legal status, migrants might have different needs for information or find themselves in different stages of the integration trajectory, e.g. someone who is not yet registered might not have access to health insurance in Antwerp. Providing correct information, according to the legal status of the user, is one of the main challenges in developing the MICADO solution.
+Legal status is determined to a great degree by the nationality of the migrant, e.g. newcomers under the free movement law of EU from other member states would be the least discriminated in that matter, as they have full access to temporary or long-term residence permits which entitle them to the same health/labour/housing/education services as the natives. There is also a clear distinction between migrants and refugees/asylum seekers, with the latter in many cases being provided with more comprehensive attention by the local services.
+This does not mean that other variables, such as knowledge of the local language, age, gender or level of income do not hinder the integration process. For instance, in Madrid, nationality seems to be the most relevant category concerning legal procedures and rights, but regarding education and employment, the level of income is also considered an important discriminating category.
+Moreover, another challenge for MICADO is the dynamism of the migrant population with regard to the constant changes in legal status that clearly affects the integration process and the access to services provided by institutions and, therefore, the information migrants might search for in the application. Profiling information is one of the key demands of the migrants. However, given the existence of prompt changes in the legal status, there is a clear trade-off to profiling information, as over-profiling it by legal status might lead to restriction of access to information and discrimination.
+The Logbook for Development (T2.4) offers a basic classification of legal status and its impact on the access to social services related to the main themes of MICADO for the four partner cities (Source: Logbook, p. 26).</p>
 </details>
 <details>
 <summary>Local authorities</summary>
