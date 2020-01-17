@@ -23,7 +23,7 @@ In the second phase, two workshops were organised in which a mixed group of migr
 </details>
 <details>
 <summary>Country Report</summary>
-<p>...</p>
+<p>The output of the co-creation workshops and interviews in WP2 were gathered and analysed cross-city by the Work package leader. To facilitate the analyses and overcome language barriers, a ‘country report’ was designed for each partner to fill in. This country report template was part of the Local Exploration Kit. The filled in report was sent to the University of Antwerp and summarized and analysed together with the other city reports. In the template, an indication was provided of the amount of words/pages used, to avoid too large differences across city reports. This was the basis for the Demand Analysis across all cities that indicated the main requirements towards a MICADO solution as mentioned by migrants, local administrations and NGOs.</p>
 </details>
 <details>
 <summary>Dashboard</summary>
