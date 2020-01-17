@@ -1,6 +1,6 @@
 In transdisciplinary projects like MICADO, one major challenge is the communication, feedback and exchange between social sciences and IT. The cooperation of disciplines ensures that the ICT solutions developed throughout the project reflect the needs and expectations of the end-users. In order to integrate different working methods from both scientific fields, this page outlines the most important methodology. 
 
-## Co-Creation Workshops (WP2)
+## Co-Creation Workshops
 In each MICADO-city (Antwerp, Bologna, Hamburg and Madrid), between June and September 2019, five workshops were held with migrants (first generation non-EU and EU migrants, with a special focus on non-EU country nationals) and a group of local stakeholders, and several interviews were done with local authorities. The aim was to specify local demands and needs in regard to migrant integration in these cities. 
 In a first phase, co-creative workshops focused on demands and needs on the four delineated MICADO-domains (education, employment, health and housing) and transversal themes. Workshops were held with a group of local stakeholders/civic society organisations and the following migrant categories:
 (1)	Refugees and asylum seekers,
