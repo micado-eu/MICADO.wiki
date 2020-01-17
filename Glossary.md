@@ -108,7 +108,7 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </details>
 <details>
 <summary>Journey Mapping</summary>
-<p>...</p>
+<p>Journey-Mapping is an example for co-creative tools and has been used in the MICADO project for the Demand Analysis with target groups. The tool helps to list and think of all key moments in which users experience or come to a particular solution. During journey mapping, the participants have to become aware of the solution, have to set out their decision making, sum up and reflect upon their first experiences when attempting to find this solution and how much they are engaged with this solution, whether they repeatedly used this solution and how it has impacted their lives. The journey mapping is particular relevant to visualise the experiences of users from the beginning to the end (Source: Local Exploration Kit, p. 9f).</p>
 </details>
 <details>
 <summary>Legal Status</summary>
@@ -134,17 +134,16 @@ The Logbook for Development (T2.4) offers a basic classification of legal status
 </details>
 <details>
 <summary>Local Solution</summary>
-<p>vis a vis Universal/Generic Solution..</p>
+<p>One main challenge in MICADO is the balance between local demands that arise out of the four piloting cities (Antwerp, Bologna, Hamburg, Madrid) and the necessity to create a universal, or generic solution applicable to all four cities. In the co-creative phase, all four cities assessed their local demands. Based on this, shared needs were identified and will be selected for development in order to create a minimum viable product applicable to all cities. This generic technological solution is supposed to function like a modular toolkit in which further functions can later be implemented by local actors. The possibilities for these will be elaborated on in the Local Uptake (WP6).</p>
 </details>
 <details>
 <summary>Local Stakeholders</summary>
-<p>The local actors/organizations that are involved in migrant integration in the MICADO-city context and are not involved in policy-making or -executing, such as NGO’s. 
-[More elaboration needed!]
+<p>The local actors/organizations that are involved in migrant integration in the MICADO-city context and are not involved in policy-making or -executing, such as NGOs, associations, initiatives, individuals and others.
 </p>
 </details>
 <details>
 <summary>Local Uptake</summary>
-<p>...</p>
+<p>An important question for the MICADO project is the local uptake after the end of the project runtime in order to ensure sustainability of the project. To ensure sufficient resources for this undertaking, all tasks of WP6 work to achieve this goal. Eventually, the development activities should shift from the MICADO team and its universal solution towards local communities and stakeholders, who are to develop more context-specific, local solutions. Subsequently those solutions should be integrated into and running on systems of these local “uptakers”, e.g. public institutions / Universities / NGOs.</p>
 </details>
 <details>
 <summary>Logbook</summary>
@@ -222,14 +221,13 @@ In addition, we only focus on adults, thus migrants above 18 years old.     • 
 </details>
 <details>
 <summary>Universal Solution</summary>
-<p>Also: generic solution visavis Local Solution...</p>
+<p>One main challenge in MICADO is the balance between local demands that arise out of the four piloting cities (Antwerp, Bologna, Hamburg, Madrid) and the necessity to create a universal, or generic solution applicable to all four cities. In the co-creative phase, all four cities assessed their local demands. Based on this, shared needs were identified and will be selected for development in order to create a minimum viable product applicable to all cities. This generic, or universal technological solution is supposed to function like a modular toolkit in which further functions can later be implemented by local actors. The possibilities for these will be elaborated on in the Local Uptake (WP6).</p>
 </details>
 <details>
 <summary>User Personas</summary>
-<p>...</p>
+<p>A user persona is a description of archetypical users. It ususally contains needs, goals, and observed behavior patterns of these users. User personas are essential in designing an application to meet the needs of users.</p>
 </details>
-
 <details>
 <summary>User Stories</summary>
-<p>...</p>
+<p>A user story is a definition of a requirement. It contains just enough information so that developers can estimate the resource needed to implement the requirement. A user story typically consists of a role, an action and a reason/benefit and could look like this: As a student (role), I want to buy a bus ticket online (action) so that I can take to bus to university (benefit).</p>
 </details>
