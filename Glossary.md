@@ -2,7 +2,7 @@ A factor hampering transdisciplinarity is the different terminology within SSH a
 
 <details>
 <summary>Advisory Board</summary>
-<p>...</p>
+<p>An external Advisory Board, to which influential experts and decision makers will be invited, was established in the first year of the project to counsel MICADO and establish networks into municipal and political institutions and organisations. This Advisory Board meets at least once a year, physically or digitally. The decision-making process in the MICADO process distributes responsibility and authority between the Project Coordinator and the Steering Committee, and makes use of the Advisory Board’s expertise as support for the decision-making.</p>
 </details>
 <details>
 <summary>Chatbot</summary>
@@ -123,7 +123,7 @@ The Logbook for Development (T2.4) offers a basic classification of legal status
 </details>
 <details>
 <summary>Local Expert and Stakeholder Committee (LESC)</summary>
-<p>...</p>
+<p>To maximize synergies and impact, MICADO sets up Local Groups, which comprise the Local Partners (funded consortium members) and Local Expert and Stakeholder Committees (LESCs). Such a structure supports, during the whole duration of the project and afterwards, the dissemination of the information on the project and its results, and ensures their acknowledgement by a broad public including policy-makers and migrant organizations on a local, national, and European level, organisations involved in migration integration, and other stakeholders. These organizations have already the knowledge, contacts and access to local, national, and EU networks to help gain access and disseminate (and scale-up) the results. Hence the Local Expert and Stakeholder Committees (LESCs), which include organisations and bodies supporting the MICADO project. LESCs constitute a link between the project and experts and stakeholders in the regions. Internally, MICADO LESCs are not segregated between the various fields or disciplines of expertise but instead invite professionals, academics, policy-makers, and NGOs to work together. LESCs will meet at least three times during the project: once at the beginning (late 2018 / early 2019) to immerse in the project and to agree upon the mutual benefit of working together, and then after one year and after two years to discuss and disseminate the interim results of MICADO and of the respective WPs, and to favour field access for the WP2 co-creation activities and WP5 local pilots. (Source: Grant Agreement, p. 49)</p>
 </details>
 <details>
 <summary>Local Exploration Kit</summary>
@@ -195,6 +195,10 @@ Any local project within the Protection System, under the provisions of integrat
 <summary>SIPROIMI</summary>
 <p>In 2018, SPRAR was renamed SIPROIMI – Protection System for Beneficiaries of International Protection and for Unaccompanied Foreign Minors (Decree-Law no. 113 of 4 October 2018, enacted as Law no. 132 of 1 December 2018).
 The new legislation sets out that access to SIPROIMI’s integrated reception services can also be provided to holders of a residence permit for special reasons: as victims of violence, trafficking, domestic violence, labour exploitation or calamities, or for poor health, or for acts of particular civic value.</p>
+</details>
+<details>
+<summary>Steering Committee</summary>
+<p>The project’s core decision-making and consultative body is the Steering Committee. It is composed of Local Group chairpersons and Work Package leaders. Thanks to such a construction, the SC represents both the content side of the project and its geography. The SC meets three times a year to evaluate the running of the project, to make those project-related decisions that require voting (e.g. Milestone confirmation, see below), and to issue recommendations for the Project Coordinator. (Source: Grant Agreement, p. 48)</p>
 </details>
 <details>
 <summary>Stigmatisation</summary>
