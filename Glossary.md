@@ -64,6 +64,10 @@ Local stakeholders in Bologna and Antwerp pointed out that the barriers to acces
 <p>The term domain is used within the MICADO project to refer to the four main thematic fields that had been identified as key areas within migrant integration. These domains have been outlined in the Grant Agreement and concern: Education, Health, Housing and Labour. During the first year of the project, these topics were extended to participation and other transversal themes, such as language and legal status. These added terms do not fit in any of the thematic domains, but rather influence and are affected by processes within these domains.</p>
 </details>
 <details>
+<summary>Dublin Regulation</summary>
+<p>...</p>
+</details>
+<details>
 <summary>ETL</summary>
 <p>ETL (Extract, Transform, Load) describes the process of loading data from one or more source system(s) and storing them in a destination system. The destination system represents the data in a different way than the source system(s), e.g. aggregated, transposed, integrated, etc.</p>
 <p>The ETL-process is usually executed at set time intervals (batch). However, depending on the source and destination systems, it is possible to implement a streaming approach.</p>
