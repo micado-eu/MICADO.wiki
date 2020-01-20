@@ -103,6 +103,11 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </p>
 </details>
 <details>
+<summary>feature / components / modules</summary>
+<p> a chunk of code that achieves certain function within a software program.</p> 
+<p> e.g. displaying picture slides on a website, or calculate the sum of multiple variables or display a interactive menu.</p>
+<summary>Implementations</summary>
+<p>  a certain way of configuring and realizing the program architecture / overall structure.</p>
 <summary>International Protection</summary>
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
@@ -170,12 +175,12 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 </p>
 </details>
 <details>
-<summary>Product</summary>
-<p>definition of product</p>
+<summary>Product / Solution</summary>
+<p>A piece of software that produces value through accomplishing certain tasks. e.g. the Google search engine, or MICADO itself is a product /solution.</p>
 </details>
 <details>
 <summary>Prototype</summary>
-<p>definition of prototype</p>
+<p>A mockup/work-in-progress of a software product that descripts the product's overall structure.</p>
 </details>
 <details>
 <summary>Residence Permit</summary>
