@@ -175,6 +175,8 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 </p>
 </details>
 <details>
+<summary>Product design</summary>
+<p>Product design describes the process of imagining, creating, and iterating products that solve users’ problems or address specific needs in a given circumstance. For MICADO, the 'product' in this phrase refers to the MICADO App.</p>
 <summary>Product / Solution</summary>
 <p>A piece of software that produces value through accomplishing certain tasks. e.g. the Google search engine, or MICADO itself is a product /solution.</p>
 </details>
