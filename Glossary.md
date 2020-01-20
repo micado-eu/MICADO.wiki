@@ -31,7 +31,7 @@ In the second phase, two workshops were organised in which a mixed group of migr
 </details>
 <details>
 <summary>Data lake</summary>
-<p>definition of data lake</p>
+<p>Usually refers to a repository of data from various sources and of various formats. Used interchangably with 'database' and 'data warehouse' despite the fact that it usually contains multiple 'databases' and its structure is less rigid than a 'data warehouse'.</p>
 </details>
 <details>
 <summary>Data Protection and Privacy Regulations</summary>
