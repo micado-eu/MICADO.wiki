@@ -96,6 +96,11 @@ Source technologies may include:
 The transformed data is loaded into the target system. Depending on the needs of the destination system, the data can either be replaced or added to the destination to keep historic data. Metadata is added to be able to audit the loading process, identify the version of the data, etc. The data structure must adhere to the schema of the destination storage system.
 </details>
 <details>
+<summary>feature / components / modules</summary>
+<p> a chunk of code that achieves certain function within a software program.</p> 
+<p> e.g. displaying picture slides on a website, or calculate the sum of multiple variables or display a interactive menu.</p>
+</details>
+<details>
 <summary>Integration</summary>
 <p>Integration, like migration, is a concept for which multiple definitions are to be found. We base ourselves on the definition applied by the International Organization for Migration: **“The two-way process of mutual adaptation between migrants and the societies in which they live, whereby migrants are incorporated into the social, economic, cultural and political life of the receiving community. It entails a set of joint responsibilities for migrants and communities, and incorporates other related notions such as social inclusion and social cohesion.”**
 _Note: Integration does not necessarily imply permanent residence. It does, however, imply consideration of the rights and obligations of migrants and societies of the countries of transit or destination, of access to different kinds of services and the labour market, and of identification and respect for a core set of values that bind migrants and receiving communities in a common purpose. In the refugee context, however, local integration as a durable solution would imply permanent residence as it refers to refugees’ “permanent settlement in a country of first asylum, and eventually being granted nationality of that country” (United Nations High Commissioner for Refugees, Master Glossary of Terms (2006), p. 14)._
@@ -103,11 +108,10 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 </p>
 </details>
 <details>
-<summary>feature / components / modules</summary>
-<p> a chunk of code that achieves certain function within a software program.</p> 
-<p> e.g. displaying picture slides on a website, or calculate the sum of multiple variables or display a interactive menu.</p>
 <summary>Implementations</summary>
 <p>  a certain way of configuring and realizing the program architecture / overall structure.</p>
+</details>
+<details>
 <summary>International Protection</summary>
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
