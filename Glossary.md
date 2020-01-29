@@ -184,7 +184,7 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 </details>
 <details>
 <summary>Pilot</summary>
-<p>....</p>
+<p>A pilot in software development is to release built software to a small set of customers in a controlled fashion. The pilot is the deployment of production software but prior to a full release of the software to all customers.</p>
 </details>
 <details>
 <summary>Product design</summary>
