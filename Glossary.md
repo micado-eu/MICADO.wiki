@@ -192,6 +192,7 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 <summary>Prototype</summary>
 <p>A mockup/work-in-progress of a software product that descripts the product's overall structure.</p>
 </details>
+<details>
 <summary>Refugee</summary>
 <p>A refugee is someone who has been forced to flee his or her country because of persecution, war or violence. A refugee has a well-founded fear of persecution for reasons of race, religion, nationality, political opinion or membership in a particular social group. Most likely, they cannot return home or are afraid to do so. War and ethnic, tribal and religious violence are leading causes of refugees fleeing their countries.</p>
 </details>
