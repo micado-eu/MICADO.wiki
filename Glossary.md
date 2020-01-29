@@ -184,7 +184,7 @@ In addition, we only focus on adults, thus migrants above 18 years old.
 </details>
 <details>
 <summary>Pilot</summary>
-<p></p>
+<p>....</p>
 </details>
 <details>
 <summary>Product design</summary>
