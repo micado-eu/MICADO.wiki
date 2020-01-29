@@ -69,7 +69,7 @@ Local stakeholders in Bologna and Antwerp pointed out that the barriers to acces
 </details>
 <details>
 <summary>Dublin Regulation</summary>
-<p>...</p>
+<p>The Dublin regime was originally established by the Dublin Convention, signed in Dublin, Ireland, on 15 June 1990. In 2003, the Dublin Convention was replaced by the Dublin II Regulation. In 2013, the Dublin III Regulation was adopted, replacing the Dublin II Regulation. The Dublin III Regulation has been in force since 1 January 2014. The Dublin system was not designed with a view to ensure the sharing of responsibility; its main purpose from the very beginning was to assign responsibility for processing an asylum application to a single Member State. The Dublin III Regulation identifies the EU country responsible for examining an asylum application, by using a hierarchy of criteria such as family unity, possession of residence documents or visas, irregular entry or stay, and visa-waived entry. In practice, however, the most frequently applied criterion is the irregular entry, meaning that the Member State through which the asylum-seeker first entered the EU is responsible for examining his or her asylum claim. The current migration and refugee crisis has revealed significant structural weaknesses in the design and implementation of the CEAS and of the Dublin regime. This has been confirmed by recent external studies on the Dublin system and acknowledged by the Commission in its communication of 6 April 2016.</p>
 </details>
 <details>
 <summary>ETL</summary>
