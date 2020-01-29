@@ -5,6 +5,10 @@ A factor hampering transdisciplinarity is the different terminology within SSH a
 <p>An external Advisory Board, to which influential experts and decision makers will be invited, was established in the first year of the project to counsel MICADO and establish networks into municipal and political institutions and organisations. This Advisory Board meets at least once a year, physically or digitally. The decision-making process in the MICADO process distributes responsibility and authority between the Project Coordinator and the Steering Committee, and makes use of the Advisory Board’s expertise as support for the decision-making.</p>
 </details>
 <details>
+<summary>Asylum seeker</summary>
+<p>When people flee their own country and seek sanctuary in another country, they apply for asylum – the right to be recognized as a refugee and receive legal protection and material assistance. An asylum seeker must demonstrate that his or her fear of persecution in his or her home country is well-founded.</p>
+</details>
+<details>
 <summary>Chatbot</summary>
 <p>A computer program designed to simulate conversation with human users, especially over the internet.
 It can be integrated with messaging application like Whatsapp, Facebook messenger, Telegram. These are called OUTPUT CHANNELS</p>
