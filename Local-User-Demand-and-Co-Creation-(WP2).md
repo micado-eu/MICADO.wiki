@@ -17,4 +17,5 @@ The comparison of these results of the workshops and interviews conducted in the
 
 ### Strategic Visualization Kit
 
-_Please fill in three paragrapohs with main points, possibly visualizations and links to relevant documents._
+The Strategic Data Visualisation Kit aims to support the project’s consortium in translating the outputs of the first year’s activities in researching migrants’ specific needs in the pilot cities into concrete technical development schemes. The kit follows an approach based on user stories, defined as natural language descriptions of features of a software application.
+The stories are collected by a story collection sheet which was developed along with the kit, which itself consists of a database storing the information and a website querying and visualising it. 
