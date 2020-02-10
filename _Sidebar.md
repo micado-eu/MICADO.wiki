@@ -9,11 +9,8 @@
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
 
-### Progress and Dates
-
 [Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
-[Upcoming Dates](https://github.com/micado-eu/MICADO/wiki/Upcoming-Dates)
 
 ### Main Project Results
 
