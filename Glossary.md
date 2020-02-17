@@ -116,6 +116,14 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 <p>  a certain way of configuring and realizing the program architecture / overall structure.</p>
 </details>
 <details>
+<summary>Information Architecture</summary>
+<p>A website’s (or intranet’s) information architecture has two main components:
+<p>identification and definition of site content and functionality</p>
+<p>the underlying organization, structure and nomenclature that define the relationships between a site’s content/functionality</p>
+The information architecture (IA) is not part of the on-screen user interface (UI) — rather, IA informs UI. The IA is documented in spreadsheets and diagrams, not in wireframes, comprehensive layouts (known as comps), or prototypes.</p>
+</details>
+<details>
+<details>
 <summary>International Protection</summary>
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
