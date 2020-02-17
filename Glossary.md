@@ -252,6 +252,10 @@ In addition, we only focus on adults, thus migrants above 18 years old.     • 
     • Local stakeholders involved in the MICADO project (one co-creation workshop per city of approx. six-eight respondents)....</p>
 </details>
 <details>
+<summary>User Flow</summary>
+<p>User flow is the path taken by a prototypical user on a website or app to complete a task. The user flow takes them from their entry point through a set of steps towards a successful outcome and final action, such as purchasing a product.</p>
+</details>
+<details>
 <summary>Universal Solution</summary>
 <p>One main challenge in MICADO is the balance between local demands that arise out of the four piloting cities (Antwerp, Bologna, Hamburg, Madrid) and the necessity to create a universal, or generic solution applicable to all four cities. In the co-creative phase, all four cities assessed their local demands. Based on this, shared needs were identified and will be selected for development in order to create a minimum viable product applicable to all cities. This generic, or universal technological solution is supposed to function like a modular toolkit in which further functions can later be implemented by local actors. The possibilities for these will be elaborated on in the Local Uptake (WP6).</p>
 </details>
