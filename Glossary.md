@@ -118,8 +118,10 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 <details>
 <summary>Information Architecture</summary>
 <p>A website’s (or intranet’s) information architecture has two main components:
-<p>identification and definition of site content and functionality</p>
-<p>the underlying organization, structure and nomenclature that define the relationships between a site’s content/functionality</p>
+<ul>
+<li>identification and definition of site content and functionality</li>
+<li>the underlying organization, structure and nomenclature that define the relationships between a site’s content/functionality</li>
+</ul>
 The information architecture (IA) is not part of the on-screen user interface (UI) — rather, IA informs UI. The IA is documented in spreadsheets and diagrams, not in wireframes, comprehensive layouts (known as comps), or prototypes.</p>
 </details>
 <details>
