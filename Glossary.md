@@ -125,7 +125,6 @@ _Note: Integration does not necessarily imply permanent residence. It does, howe
 The information architecture (IA) is not part of the on-screen user interface (UI) — rather, IA informs UI. The IA is documented in spreadsheets and diagrams, not in wireframes, comprehensive layouts (known as comps), or prototypes.</p>
 </details>
 <details>
-<details>
 <summary>International Protection</summary>
 <p>The institution of international protection was introduced in the European regulations through European Directive 2004/83/EC. International protection includes the statuses of refugee and of subsidiary protection</p>
 </details>
