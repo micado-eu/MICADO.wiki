@@ -75,14 +75,23 @@ Local stakeholders in Bologna and Antwerp pointed out that the barriers to acces
 <details>
 <summary>Education and Integration</summary>
 <p> Education, together with employment, is the most researched dimension both in literature and statistically. Labour market prospects vary significantly with educational attainment. Hence, endowments with formal education are a key indicator of equal opportunities.
+
 * Tertiary education is clearly less common among non-EU born individuals in comparison to both natives and people born in other EU-countries, a result that is more pronounced than in the EU-average. 
+
 * Educational barriers and underachievement for first generation and even second-generation migrants can partially explain the obstacles that third-country nationals face to enter the labour market, as the effect remains even when they have higher qualifications.
+
 * Language skills intersect between education and the labour market. Deficient skills in the host country’s language are one of the most pertinent employment obstacles.
+
 * The performance of migrants is worse than native pupils with no migrant background in any of the countries. Native-born pupils with parents born abroad perform better than foreign-born but the difference is not as large as when compared with natives with no migration background. 
+
 * Migrants are also more likely to leave school early in all four countries and the Not in Education, Employment or Training (NEET) rate among people born abroad is clearly higher compared to the native-born in Consortium countries in 2018. 
+
 * A crucial factor that has a positive influence on the area of education are the students’ own aspirations, which are generally higher among migrants than among native students; given the choice, migrant students are more likely to choose pathways leading towards higher academic qualifications. 
+
 * A frequently addressed topic in recent literature on the interconnections of education and integration is discrimination and segregation. Migrant children receive disproportionately higher recommendations for the lowest level of secondary education. 
+
 * Regarding the educational dimension, migrant-specific comparative data are tremendously scarce at the regional level.
+
 * Linking policies and outcomes is particularly difficult in the policy field of education, where efforts have proved irrelevant to children’s performance. Research shows that there might be a gap between intentions and implementation, meaning that measures are probably taken too late instead of at primary and pre-primary level, where the effect would be greater. It especially demonstrates that results are strongly related to structural and contextual socio-economic factors in the country and parents.</p>
 </details>
 <details>
