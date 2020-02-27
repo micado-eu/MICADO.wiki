@@ -5,13 +5,13 @@
 
 ### Organizational
 
+[Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
+
 [How do we collaborate?](https://github.com/micado-eu/MICADO/wiki/How-do-we-collaborate%3F)
 
 [Ho do we communicate?](https://github.com/micado-eu/MICADO/wiki/Communication-Conventions)
 
 [Glossary](https://github.com/rosathoneick/MICADO/wiki/Glossary)
-
-[Timeline & Progress](https://github.com/micado-eu/MICADO/wiki/Timeline-and-Progress)
 
 
 ### Main Project Results
@@ -23,4 +23,4 @@
 [Development (WP4)](https://github.com/micado-eu/MICADO/wiki/Development-(WP4))
 
 
-_... tbc later in the project_
+_... tbc continuously_
