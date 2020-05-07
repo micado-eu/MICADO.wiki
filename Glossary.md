@@ -14,6 +14,21 @@ A factor hampering transdisciplinarity is the different terminology within SSH a
 It can be integrated with messaging application like Whatsapp, Facebook messenger, Telegram. These are called OUTPUT CHANNELS</p>
 </details>
 <details>
+<summary>Cockpit</summary>
+<p>“Going beyond mere dashboard visualisations, cockpits imply higher levels of interaction and procedural steps leading to specific results and outcomes” (Noennig). Cockpits are interactive applications that offer specific services and information according to the settings made by the user. Similar to dashboards, cockpits use information and data sets that were made available to it in the underlying databases. Furthermore, with the option to add personal information, a cockpit can easily become a personalized tool that facilitates the exchange of information between users and therefore simplifies processes that are currently very time-consuming. Available information is selected on the basis of the filter settings made by the user and thus only the content that is actually useful for the user is displayed. The content can be searched for keywords and further filtered, thus cockpits help in reducing information overload. Interactive cockpit tools “support specific actions with well-guided procedures (searching, decision-making, matchmaking)” (Noennig). Therefore, they have become increasingly popular in different fields, ranging from economy to politics and, more specifically, administrations. For example, public administrations may use a cockpit to understand how a new development project resulting in an increased number of residents will affect the existing social infrastructure of this area and where a new school or kindergarten is needed.  
+
+Features of a cockpit:
+
+* interactive
+
+* individualized
+
+* use of real-time information
+
+* offer well-guided procedures for interaction
+</p>
+</details>
+<details>
 <summary>Co-Creation</summary>
 <p>Co-creative methods can be briefly defined as a participatory and inductive approach that aims to stimulate collective creativity in order to jointly develop an idea, which could later turn into the actual development of a tool, policy or product. Ideally, the co-creative process consists of four phases: 1) the co-analysis of the problem, 2) the co-design of the solution, 3) the co-evaluation and 4) the co-implementation of the idea (Stembert 2017).
 Within the MICADO-project, the methodology was implemented in two phases. In a first phase, co-creative workshops focused on demands and needs on the four delineated MICADO-domains (education, employment, health and housing) and transversal themes. Workshops were held with a group of local stakeholders/civic society organisations and the following migrant categories:
@@ -31,7 +46,19 @@ In the second phase, two workshops were organised in which a mixed group of migr
 </details>
 <details>
 <summary>Dashboard</summary>
-<p>A data dashboard is an information management tool that visually tracks, analyzes and displays key performance indicators</p>
+<p>A dashboard is a "precisely designed information display" (Noennig) that makes essential information visible at a glance. By summarizing crucial data sets on a dashboard, complex information can be specified and thus provide a good basis for decisions. "Dashboards allow to manage complex data and indicators as well as to gain a situational overview with diagrams and map visualizations" (Munteanu, Hamman, Mörtenhuber). Often used options of visualisation include bar, column or pie charts, maps, speedometers, progress bars, and tables. When interactive elements are integrated on a dashboard, e.g. buttons or sliders, which either display the data over time or simulate future scenarios based on previous data, a dashboard easily becomes an interactive cockpit. In addition, in some dashboards users may call more detailed information and data by clicking on a graph. Dashboards are thus a summary and visualization of existing data sets, which might be continuously updated in the background. 
+
+Features of a dashboard:
+
+* all essential information is presented on one interface
+
+* information is visualized, e.g. in diagrams or graphs
+
+* in-depth analyses of statistical data and further details can be displayed by clicking on single dashboard graphs
+
+* visualisation of real-time information (often)
+
+* optionally, dashboards can provide information when targets are reached or a value is in a critical range, so that a quick reaction is possible</p>
 </details>
 <details>
 <summary>Data lake</summary>
