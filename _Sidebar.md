@@ -29,4 +29,6 @@
 
 [Actions and getters](https://github.com/micado-eu/MICADO/wiki/Actions-and-getters)
 
+[Passing ID's through props](https://github.com/micado-eu/MICADO/wiki/Passing-ID's-through-props)
+
 _... tbc continuously_
