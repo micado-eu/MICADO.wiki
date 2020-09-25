@@ -23,4 +23,8 @@
 [Development (WP4)](https://github.com/micado-eu/MICADO/wiki/Development-(WP4))
 
 
+### Coding rules
+
+[Database changes](https://github.com/micado-eu/MICADO/wiki/Database-changes)
+
 _... tbc continuously_
