@@ -27,4 +27,6 @@
 
 [Database changes](https://github.com/micado-eu/MICADO/wiki/Database-changes)
 
+[Actions and getters](https://github.com/micado-eu/MICADO/wiki/Actions-and-getters)
+
 _... tbc continuously_
