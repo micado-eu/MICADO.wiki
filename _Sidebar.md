@@ -31,4 +31,6 @@
 
 [Passing ID's through props](https://github.com/micado-eu/MICADO/wiki/Passing-ID's-through-props)
 
+[Translation flow](https://github.com/micado-eu/MICADO/wiki/Translation-flow)
+
 _... tbc continuously_
