@@ -33,4 +33,8 @@
 
 [Translation flow](https://github.com/micado-eu/MICADO/wiki/Translation-flow)
 
+
+### Deployment
+[Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
+
 _... tbc continuously_
