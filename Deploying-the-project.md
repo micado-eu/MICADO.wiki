@@ -23,7 +23,7 @@ First clone the deployment repository with the following command:
 `cd micado_deployment`
   
 After that create some required directories using the following command:  
-`mkdir db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
+`mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
   
 Create a prod.env file with the following content (contains passwords so change them accordingly):
 ```
