@@ -75,6 +75,7 @@ The identity server container the information neeced to enable users to login an
 #### Adding the Service Provider for migrant users
 The migrant users need to be able to login so we need to add a Service Provider in the main tenant of the Identity Server.
 This is done importing the migrants_sp.xml file
+![Adding Service Provider](../img/sp.png)
 
 #### Adding Tenants
 
@@ -96,7 +97,7 @@ Go to the next page and fill the text fields with the following (in the name and
 * Endpoint: http://backend:3000
 
 Than you have to set the CORS properties of the API as shown in the picture below.
-![API manager CORS configuration](/img/api_manager_conf.png)
+![API manager CORS configuration](../img/api_manager_conf.png)
 
 After saving go to Lifecycle and click on Publish.  
 
