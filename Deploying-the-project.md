@@ -78,9 +78,33 @@ This is done importing the migrants_sp.xml file
 ![Adding Service Provider](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/sp.png)
 
 #### Adding Tenants
+MICADO needs to have a tenant for the PA so the admin needs to create this in the Identity Server
+This is done as shown i the picture below
+![Register tenant](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/register_tenant.png)
+
 
 #### Configuring PA tenant
-The PA need to have its own tenant to separate users from the users of the migrant 
+The PA need to have its own tenant to separate users from the users of the migrant so the admin needs to create a Service Provider as done for the migrants.
+This operation needs to be done by the admin of the PA tenant and NOT by the admin of the Identity Server.
+So after logging as PA tenat admin the pa_sp.xml file has to be imported.
+
+##### Adding roles
+The PA application has its own roles:
+* micado_superadmin
+* micado_migrant_manager
+
+To add roles the PA tenant admin has to go to the Add Role page and add the two above like in the picture below
+![Add PA roles](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/add_pa_role.png)
+Mind that the role has to be added as APPLICATION and than press finish
+
+Repeat this operation for all roles, the result should be like the following image
+![PA roles](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/pa_role_list.png)
+
+Than the admin of the tenant MUST be assigned the role of the "micado_superadmin" as shown below
+![assign superadmin to admin](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/add_admin_role.png)
+
+
+After the 
 
 
 ### Configuring the API manager
@@ -97,7 +121,7 @@ Go to the next page and fill the text fields with the following (in the name and
 * Endpoint: http://backend:3000
 
 Than you have to set the CORS properties of the API as shown in the picture below.
-![API manager CORS configuration](../img/api_manager_conf.png)
+![API manager CORS configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_conf.png)
 
 After saving go to Lifecycle and click on Publish.  
 
