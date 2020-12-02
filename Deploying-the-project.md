@@ -62,13 +62,27 @@ COUNTLY_MIGRANTS_API_KEY=xxxx
   
 Edit the .env file with the configuration you need (mainly the hostnames).
 
-After that you can run the following commands to start deploying the backend:
+After that you can run the following commands to start deploying the backend - note that you need to be sure that mongo is started before running the replica init container (it configure the mongodb as a single replicaset). Only after all of this has been done countly can start otherwise you will get errors.
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d micado_db mongodb balancer)
+(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d mongo-init-replica)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
 ```
+### Configuring the identity server
+The identity server container the information neeced to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers
 
+#### Adding the Service Provider for migrant users
+The migrant users need to be able to login so we need to add a Service Provider in the main tenant of the Identity Server.
+This is done importing the migrants_sp.xml file
+
+#### Adding Tenants
+
+#### Configuring PA tenant
+The PA need to have its own tenant to separate users from the users of the migrant 
+
+
+### Configuring the API manager
 When everything is up access the gateway (gateway.<MY_DOMAIN>) to configure the backend.  
   
 Login and after that press the *create API* button -> *Existing REST API*.  
@@ -81,11 +95,22 @@ Go to the next page and fill the text fields with the following (in the name and
 * Version: 1.0.0
 * Endpoint: http://backend:3000
 
+Than you have to set the CORS properties of the API as shown in the picture below.
+![API manager CORS configuration](/img/api_manager_conf.png)
+
 After saving go to Lifecycle and click on Publish.  
 
 You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and generating it with the Key Generation Wizard in API Credentials.  
   
 Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with the new key.  
+
+
+
+### Configuring Countly
+Since application get monitored we need the client secrets also from this component before starting the applications.
+
+To do this we need to configure countly, but in this case we need to have also nginx running since the interface of Countly is proxied by it.
+
   
 Then run the following commands to deploy the frontend:  
 ```
