@@ -75,7 +75,7 @@ The identity server container the information neeced to enable users to login an
 #### Adding the Service Provider for migrant users
 The migrant users need to be able to login so we need to add a Service Provider in the main tenant of the Identity Server.
 This is done importing the migrants_sp.xml file
-![Adding Service Provider](/blob/master/img/sp.png)
+![Adding Service Provider](../blob/master/img/sp.png)
 
 #### Adding Tenants
 
