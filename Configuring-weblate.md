@@ -28,7 +28,7 @@ Now that we created our component we can automatically generate all the other co
 
 1. Open the 'topic' component > Manage > Addons
 2. Component discovery > Install
-3. Use the following regex: (?P<component>[^/]*)\.(?P<language>[^/.]*)\.json and for the base language file {{ component }}.en.json
+3. Use the following regex: `(?P<component>[^/]*)\.(?P<language>[^/.]*)\.json` and for the base language file `{{ component }}.en.json`
 4. Save
 
 From now on, weblate can be used to translate the components.
