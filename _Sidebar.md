@@ -37,4 +37,6 @@
 ### Deployment
 [Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
 
+[Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
+
 _... tbc continuously_
