@@ -80,8 +80,10 @@ Go to the next page and fill the text fields with the following (in the name and
 * Context: /backend
 * Version: 1.0.0
 * Endpoint: http://backend:3000
-  
-After saving you can get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and generating it with the Key Generation Wizard in API Credentials.  
+
+After saving go to Lifecycle and click on Publish.  
+
+You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and generating it with the Key Generation Wizard in API Credentials.  
   
 Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with the new key.  
   
