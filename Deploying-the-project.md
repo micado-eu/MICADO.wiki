@@ -70,7 +70,7 @@ After that you can run the following commands to start deploying the backend - n
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
 ```
 ### Configuring the identity server
-The identity server container the information neeced to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers
+The identity server contains the information needed to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers
 
 #### Adding the Service Provider for migrant users
 The migrant users need to be able to login so we need to add a Service Provider in the main tenant of the Identity Server.
@@ -79,14 +79,14 @@ This is done importing the migrants_sp.xml file
 
 #### Adding Tenants
 MICADO needs to have a tenant for the PA so the admin needs to create this in the Identity Server
-This is done as shown i the picture below
+This is done as shown in the picture below
 ![Register tenant](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/register_tenant.png)
 
 
 #### Configuring PA tenant
-The PA need to have its own tenant to separate users from the users of the migrant so the admin needs to create a Service Provider as done for the migrants.
+The PA needs to have its own tenant to separate users from the users of the migrant app so the admin needs to create a Service Provider as done for the migrants.
 This operation needs to be done by the admin of the PA tenant and NOT by the admin of the Identity Server.
-So after logging as PA tenat admin the pa_sp.xml file has to be imported.
+So after logging as PA tenant admin the pa_sp.xml file has to be imported.
 
 ##### Adding roles
 The PA application has its own roles:
@@ -108,7 +108,7 @@ After the
 
 
 ### Configuring the API manager
-When everything is up access the gateway (gateway.<MY_DOMAIN>) to configure the backend.  
+When everything is up, access the gateway (gateway.<MY_DOMAIN>) to configure the backend.  
   
 Login and after that press the *create API* button -> *Existing REST API*.  
   
