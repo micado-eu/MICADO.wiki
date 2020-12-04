@@ -20,6 +20,8 @@
 
 [Local User Demand and Co-Creation (WP2)](https://github.com/micado-eu/MICADO/wiki/Local-User-Demand-and-Co-Creation-(WP2))
 
+[Concept Integration (WP3)](https://github.com/micado-eu/MICADO/wiki/Concept-Integration)) 
+
 [Development (WP4)](https://github.com/micado-eu/MICADO/wiki/Development-(WP4))
 
 
