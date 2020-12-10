@@ -23,8 +23,8 @@ First clone the deployment repository with the following command:
 `cd micado_deployment`
   
 After that create some required directories and files using the following commands (you might need `sudo` for some of these commands):  
-`mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images` 
-`touch traefik/traefik-acme/acme.json` 
+`mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
+`touch traefik/traefik-acme/acme.json`  
 `chmod 600 traefik/traefik-acme/acme.json`
   
 Create a prod.env file with the following content (contains passwords so change them accordingly):
