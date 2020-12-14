@@ -1,6 +1,19 @@
-Requirements:
-- Docker and docker-compose installed
+## 1. Check dependencies
+- Docker and docker-compose must be installed
 
+## 2. Clone the project
+First clone the deployment repository with the following command:  
+- `git clone https://github.com/micado-eu/micado_deployment`  
+- `cd micado_deployment`
+
+## 3. Create folders
+After that create some required directories and files using the following commands (you might need `sudo` for some of these commands):  
+- `mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
+- `touch traefik/traefik-acme/acme.json`  
+- `chmod 600 traefik/traefik-acme/acme.json`
+  
+## 4. Configure `.env` file
+Edit the .env file with the configuration you need (mainly the hostnames).
 Given a target domain <MY_DOMAIN> the hostnames that should be created are:
 * migrants.<MY_DOMAIN>
 * pa.<MY_DOMAIN>
@@ -18,15 +31,7 @@ Given a target domain <MY_DOMAIN> the hostnames that should be created are:
 * admin2.<MY_DOMAIN>
 * smtp.<MY_DOMAIN>
 
-First clone the deployment repository with the following command:  
-`git clone https://github.com/micado-eu/micado_deployment`  
-`cd micado_deployment`
-  
-After that create some required directories and files using the following commands (you might need `sudo` for some of these commands):  
-`mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
-`touch traefik/traefik-acme/acme.json`  
-`chmod 600 traefik/traefik-acme/acme.json`
-  
+## 5. Configure `prod.env` file
 Create a prod.env file with the following content (contains passwords so change them accordingly):
 ```
 WSO2_API_ADMIN_PWD=secretpassword1
@@ -61,9 +66,7 @@ RESPOND_TO_LIVECHAT=true
 COUNTLY_MIGRANTS_APP_ID=xxx
 COUNTLY_MIGRANTS_API_KEY=xxxx
 ```
-  
-Edit the .env file with the configuration you need (mainly the hostnames).
-
+## 6. Run containers
 After that you can run the following commands to start deploying the backend - note that you need to be sure that mongo is started before running the replica init container (it configure the mongodb as a single replicaset). Only after all of this has been done countly can start otherwise you will get errors.
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d micado_db mongodb balancer)
@@ -71,45 +74,46 @@ After that you can run the following commands to start deploying the backend - n
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
 ```
-### Configuring the identity server
-The identity server contains the information needed to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers
+## 7. Configure the identity server
+The identity server contains the information needed to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers.
 
-#### Adding the Service Provider for migrant users
+### 7.1 Adding the Service Provider for migrant users
 The migrant users need to be able to login so we need to add a Service Provider in the main tenant of the Identity Server.
-This is done importing the migrants_sp.xml file
+This is done importing the migrants_sp.xml file.
+
 ![Adding Service Provider](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/sp.png)
 
-#### Adding Tenants
-MICADO needs to have a tenant for the PA so the admin needs to create this in the Identity Server
-This is done as shown in the picture below
+### 7.2 Adding Tenants
+MICADO needs to have a tenant for the PA so the admin needs to create this in the Identity Server.
+This is done as shown in the picture below.
+
 ![Register tenant](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/register_tenant.png)
 
 
-#### Configuring PA tenant
+### 7.3 Configuring PA tenant
 The PA needs to have its own tenant to separate users from the users of the migrant app so the admin needs to create a Service Provider as done for the migrants.
 This operation needs to be done by the admin of the PA tenant and NOT by the admin of the Identity Server.
 So after logging as PA tenant admin the pa_sp.xml file has to be imported.
 
-##### Adding roles
+### 7.4 Adding roles
 The PA application has its own roles:
 * micado_superadmin
 * micado_migrant_manager
 
 To add roles the PA tenant admin has to go to the Add Role page and add the two above like in the picture below
-![Add PA roles](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/add_pa_role.png)
-Mind that the role has to be added as APPLICATION and than press finish
 
-Repeat this operation for all roles, the result should be like the following image
+![Add PA roles](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/add_pa_role.png)
+
+Mind that the role has to be added as APPLICATION and than press finish.
+
+Repeat this operation for all roles, the result should be like the following image.
+
 ![PA roles](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/pa_role_list.png)
 
 Than the admin of the tenant MUST be assigned the role of the "micado_superadmin" as shown below
+
 ![assign superadmin to admin](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/add_admin_role.png)
-
-
-After the 
-
-
-### Configuring the API manager
+## 8. Configure the API manager
 When everything is up, access the gateway (gateway.<MY_DOMAIN>) to configure the backend.  
   
 Login and after that press the *create API* button -> *Existing REST API*.  
@@ -123,6 +127,7 @@ Go to the next page and fill the text fields with the following (in the name and
 * Endpoint: http://backend:3000
 
 Than you have to set the CORS properties of the API as shown in the picture below.
+
 ![API manager CORS configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_conf.png)
 
 After saving go to Lifecycle and click on Publish.  
@@ -131,14 +136,11 @@ You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/dev
   
 Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with the new key.  
 
-
-
-### Configuring Countly
+## 9. Configure Countly
 Since application get monitored we need the client secrets also from this component before starting the applications.
 
 To do this we need to configure countly, but in this case we need to have also nginx running since the interface of Countly is proxied by it.
 
-  
 Then run the following commands to deploy the frontend:  
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d nginx data_migrants data_pa data_ngo)
