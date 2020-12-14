@@ -9,6 +9,7 @@ First clone the deployment repository with the following command:
 ## 3. Create folders
 After that create some required directories and files using the following commands (you might need `sudo` for some of these commands):  
 - `mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
+- `chmod 777 shared_images`
 - `touch traefik/traefik-acme/acme.json`  
 - `chmod 600 traefik/traefik-acme/acme.json`
   
