@@ -35,6 +35,9 @@
 
 [Translation flow](https://github.com/micado-eu/MICADO/wiki/Translation-flow)
 
+### Components guides
+
+[Glossary Editor and Glossary Editor Viewer](https://github.com/micado-eu/MICADO/wiki/Glossary-Editor-and-Glossary-Editor-Viewer)
 
 ### Deployment
 [Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
