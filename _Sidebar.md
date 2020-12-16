@@ -38,6 +38,7 @@
 ### Components guides
 
 [Glossary Editor and Glossary Editor Viewer](https://github.com/micado-eu/MICADO/wiki/Glossary-Editor-and-Glossary-Editor-Viewer)
+[ImageUploader](https://github.com/micado-eu/MICADO/wiki/ImageUploader)
 
 ### Deployment
 [Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
