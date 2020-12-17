@@ -60,7 +60,13 @@ Vue template:
     glossary_fetched
     :lang="lang"
     readMore
-/>
+    @readMorePressed="doSomething"
+    @readLessPressed="doSomethingElse"
+>
+    <template v-slot:append>
+        <span>Some content</span>
+    </template>
+</glossary-editor-viewer>
 ```
 Props:
 - content: Markdown or HTML string with the editor content (see isContentHTML prop).
@@ -73,6 +79,11 @@ to “en”.
 - isContentHTML: Set this prop to true if the content passed in the content prop is an HTML string.
 Defaults to false.
 - readMore: If set, the content will be truncated to 300 characters and a read more button will be displayed. When pressed, the full content will be shown. Defaults to false.  
+It emits the following events:
+- readMorePressed: Emitted when the read more button is pressed (button only shown if readMore is set)
+- readLessPressed: Emitted when the read less button is pressed (button only shown if readMore is set)  
+It has the followings slots available:
+- Append: Inserts the content after the text (between the text and the read more/less button if readMore is set)
 The editor viewer is customizable using css.
 ### Mixin markdownConverterMixin.js
 Both components are based around the markdownConverterMixin mixin. There should not be a need to
