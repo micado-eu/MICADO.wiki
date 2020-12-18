@@ -1,5 +1,10 @@
-## 1. Check dependencies
+## 1. System requirements
+- 4 CPUs
+- 10 GB of RAM
+- 50 GB of Disk
+- CentOS 7 (not 8!)
 - Docker and docker-compose must be installed
+- public IP address
 
 ## 2. Clone the project
 First clone the deployment repository with the following command:  
