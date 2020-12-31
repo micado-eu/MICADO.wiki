@@ -21,15 +21,6 @@ Before we can configure weblate we have to generate the translation files and pu
 ![](https://github.com/micado-eu/MICADO/blob/master/img/step4.png)
 ![](https://github.com/micado-eu/MICADO/blob/master/img/step5.png)
 
-## Configure git
-
-1. Go to the git url and create a new repository.
-2. Go to the new repository > settings > webhooks
-3. Create a new webhook that notifies Weblate when a push has happened.
-4. Set the MICADO_GIT_URL environment variable for the backend code to the new repo: http://\<user\>:\<password\>@git:3000/\<repo\>.git
-5. Now call the 'upload translations' to force the backend to initialize the repo and generate the json files.
-6. Check if the git repo now contains json files for all the components.
-
 
 ## Create project in Weblate
 
