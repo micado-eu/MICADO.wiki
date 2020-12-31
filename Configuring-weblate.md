@@ -2,10 +2,31 @@
 
 ## Configure git
 
+We will configure git to work with the postgres database (micado_db).
+
+1. Start the git and micado_db service and browse to the gitea url.
+2. Go to the login page and configure gitea to work with postgres (Use GITEA_DB_PWD as the password).
+![](https://github.com/micado-eu/MICADO/blob/master/img/step1.png)
+![](https://github.com/micado-eu/MICADO/blob/master/img/step2.png)
+3. Now it's time to create a new repository. Make sure to check the 'Initialize repository', otherwise you will have to manually initialize the repo afterwards with for example a empty README file.
+![](https://github.com/micado-eu/MICADO/blob/master/img/step3.png)
+4. Create a new webhook that notifies Weblate when a push has happened.
+
+## Initialize the repo with translations files
+
+Before we can configure weblate we have to generate the translation files and put them into the new git repository.
+
+1. Make sure the MICADO_GIT_URL variable is set to point to the repo created in the previous step. (http://\<user\>:\<pwd\>@git:3000/\<user\>/\<repo\>.git)
+2. Now press the 'upload translations' button in the PA application or call the SendToTranslation controller directly to force the backend to initialize the repo and generate the json files.
+![](https://github.com/micado-eu/MICADO/blob/master/img/step4.png)
+![](https://github.com/micado-eu/MICADO/blob/master/img/step5.png)
+
+## Configure git
+
 1. Go to the git url and create a new repository.
 2. Go to the new repository > settings > webhooks
 3. Create a new webhook that notifies Weblate when a push has happened.
-4. Set the MICADO_GIT_URL environment variable for the backend code to the new repo: http://<user>:<password>@git:3000/<repo>.git
+4. Set the MICADO_GIT_URL environment variable for the backend code to the new repo: http://\<user\>:\<password\>@git:3000/\<repo\>.git
 5. Now call the 'upload translations' to force the backend to initialize the repo and generate the json files.
 6. Check if the git repo now contains json files for all the components.
 
