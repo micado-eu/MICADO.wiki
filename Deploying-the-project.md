@@ -77,6 +77,10 @@ After that you can run the following commands to start deploying the backend - n
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d micado_db mongodb balancer)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d mongo-init-replica)
+(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d git weblate cache)
+```
+Before continuing, you have to configure weblate to enable translations. You can learn how to configure Weblate here: [Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
+```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
 ```
@@ -152,6 +156,5 @@ To do this we need to configure countly, but in this case we need to have also n
 Then run the following commands to deploy the frontend:  
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d nginx data_migrants data_pa data_ngo)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d git weblate cache)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d dashboard)
 ```
