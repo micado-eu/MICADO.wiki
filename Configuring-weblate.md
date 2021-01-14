@@ -11,6 +11,8 @@ We will configure git to work with the postgres database (micado_db).
 3. Now it's time to create a new repository. Make sure to check the 'Initialize repository', otherwise you will have to manually initialize the repo afterwards with for example a empty README file.
 ![](https://github.com/micado-eu/MICADO/blob/master/img/step3.png)
 4. Create a new webhook that notifies Weblate when a push has happened.
+![](https://github.com/micado-eu/MICADO/blob/master/img/step6.png)
+
 
 ## Initialize the repo with translations files
 
