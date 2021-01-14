@@ -80,6 +80,9 @@ After that you can run the following commands to start deploying the backend - n
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d git weblate cache)
 ```
 Before continuing, you have to configure weblate to enable translations. You can learn how to configure Weblate here: [Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
+
+Then run the following commands to start the backend services:
+
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
@@ -152,6 +155,15 @@ Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with 
 Since application get monitored we need the client secrets also from this component before starting the applications.
 
 To do this we need to configure countly, but in this case we need to have also nginx running since the interface of Countly is proxied by it.
+
+The first time you enter the Countly service (monitoring.<YOUR_DOMAIN>) you will be asked to create an account. After creating an account and log in you have to create a new app. You will have to create an app for each  of the frontend apps (PA, migrants, CSO). For the PA and CSO applications choose Application Type Web, for the migrants app choose the Mobile Application Type. After creating each app you can configure the following prod.env variables:
+- COUNTLY_MIGRANTS_APP_ID=the app id
+- COUNTLY_MIGRANTS_API_KEY=the api key. You can get this by clicking on the top right of the screen on the user icon.
+- COUNTLY_PA_APP_KEY=the app key of the PA app
+- COUNTLY_MIGRANTS_APP_KEY=the app key of the migrants app
+- COUNTLY_NGO_APP_KEY=the app key of the CSO app
+
+![Countly Configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/countly_config.png)
 
 Then run the following commands to deploy the frontend:  
 ```
