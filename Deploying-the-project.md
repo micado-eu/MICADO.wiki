@@ -132,14 +132,16 @@ Go to the next page and fill the text fields with the following (in the name and
 * Version: 1.0.0
 * Endpoint: http://backend:3000
 
-Than you have to set the CORS properties of the API as shown in the picture below.
+Then in Runtime Configuration you have to set the CORS and Application Level Security properties of the API as shown in the picture below.
 
-![API manager CORS configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_conf.png)
+![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_conf_v2.png)
 
 After saving go to Lifecycle and click on Publish.  
 
-You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and generating it with the Key Generation Wizard in API Credentials.  
-  
+You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and click on Subscribe to an application -> Subscribe -> Manage App -> Api Key -> Generate.
+![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_1.png)
+![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_2.png)
+![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_3.png)
 Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with the new key.  
 
 ## 9. Configure Countly
