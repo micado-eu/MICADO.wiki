@@ -47,6 +47,6 @@
 [Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
 
 ### Content Collection
-[Style Guide for Conten Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
+[Style Guide for Content Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
 
 _... tbc continuously_
