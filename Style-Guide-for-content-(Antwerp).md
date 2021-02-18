@@ -1,4 +1,4 @@
-**Why a style guide? **
+**Why a style guide?**
 
 Visitors to the Micado application want to find information easily and quickly and understand it immediately. Among the visitors who will consult Micado are also vulnerable migrants, with limited language skills, limited experience in looking up information on the internet and in using digital tools. Therefore, Micado aims to provide a simple, neutral and visually clear representation of the information.
 
