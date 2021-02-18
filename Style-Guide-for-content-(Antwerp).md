@@ -45,7 +45,7 @@ e.g. Saturday 5 November 2016
 * Write actively and in the present tense.
 * Use as few auxiliary verbs as possible. 
 * Example: Do you like to play football? 
-> **NOT**: then you can participate in **but**: then you take part in.
+> **NOT**: then you could participate in **better to use**: then you take part in.
 
 
 * Write in clear language. Avoid formal language (such as present - better = now) and technical jargon. Do you have to use technical jargon? Then explain what it means.
