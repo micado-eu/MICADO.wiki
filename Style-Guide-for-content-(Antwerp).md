@@ -26,18 +26,14 @@ Make your text scannable by subdividing it into paragraphs, sub-titles, pictures
 * Limit to 1 level of subtitles
 * Never underline (this suggests a link) 
 * Do not use italics.
-* Use **bold **to emphasise something
-* **Links**: In Micado you can choose to write a link to a website in full or to hide it under a word. (Hover your mouse over the word until you see a black bar add link. Hide all links that are too long.
+* Use **bold** to emphasise something
+* **Links**: In Micado you can choose to write a link to a website in full (www.xxxx.com) or to hide it under a word. (Hover your mouse over the word until you see a black bar add link.)
+Hide all links that are too long or have lots of extensions under a word or a group of words. 
 
-
-https://www.xxxxxx.be/nl/grewed/12dgftg/1
-https://www.xxxx.be    of  Go to website X
 ! Attention: Do not just create a link that takes the user outside the Micado app. Think carefully whether it is relevant to the user and whether the website is accessible to vulnerable migrants.  
-
 
 **Typographies**
 In some parts of Micado, special fields are provided for dates, hours, cost. If this is not the case and you want to include this info in the description, please choose:
-
 
 * **Dates**: In full or separated by dashes 05/11/2016 
 e.g. Saturday 5 November 2016 
@@ -49,12 +45,13 @@ e.g. Saturday 5 November 2016
 * Write actively and in the present tense.
 * Use as few auxiliary verbs as possible. 
 * Example: Do you like to play football? 
-> then you can participate in
-> then you take part in'
+> **NOT**: then you can participate in **but**: then you take part in.
+
+
 * Write in clear language. Avoid formal language (such as present - better = now) and technical jargon. Do you have to use technical jargon? Then explain what it means.
 * Do not use abbreviations.
 * Write concretely and aptly. Use precise wording. Don't say 'some', but tell how many, don't say 'some day' but give the exact time.	
-Choose simple words, level B1. 
+Choose simple words, try not to use words that require a language level higher then level B1. 
 
 
 **Visual material**
@@ -66,11 +63,10 @@ Attention: Use royalty-free photos or photos for which you have permission from 
 Documents can also be displayed, but always check that they are not already included in the document category, allowing you to select them.
 When uploading documents, keep in mind the WCAG guidelines for PDF and other documents.
 
-! **Please ** note that this is not the correct place to use icons. Icons are there to help the user navigate through the website. When the user has arrived at a file, an icon is usually no longer relevant. 
+! **Please** note that this is not the correct place to use icons. Icons are there to help the user navigate through the website. When the user has arrived at a file, an icon is usually no longer relevant. 
  
 Photo type allowed: png, gif, jpg, jpeg
-Minimum size: ?
-Maximum size: 4MB?
+The size of the picture will automatically adapt to the needed size in the app.
 
 **Video**
 You cannot upload a video directly in Micado. However, you can link to a website where a video can be found. Please note that you should only do this if the video is accessible to the target audience and meets the WCAG guidelines.
