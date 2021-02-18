@@ -23,14 +23,14 @@ Make your text scannable by subdividing it into paragraphs, sub-titles, pictures
 * **Paragraphs**: give only one idea per paragraph. If you change the subject, create a new paragraph.
 * **Intertitles**: make bold
 * **Enumerations**: use bullets
-* Limit to 1 level of subtitles
+* Limit to **1 level** of subtitles if possible
 * Never underline (this suggests a link) 
-* Do not use italics.
+* Do **not** use italics, this is very hard to read for people with less developed reading skills
 * Use **bold** to emphasise something
 * **Links**: In Micado you can choose to write a link to a website in full (www.xxxx.com) or to hide it under a word. (Hover your mouse over the word until you see a black bar add link.)
 Hide all links that are too long or have lots of extensions under a word or a group of words. 
 
-! Attention: Do not just create a link that takes the user outside the Micado app. Think carefully whether it is relevant to the user and whether the website is accessible to vulnerable migrants.  
+! Attention: Do not just create a link that takes the user outside the Micado app. Think carefully about whether it is relevant to the user and whether the website is accessible to vulnerable migrants.  
 
 **Typographies**
 In some parts of Micado, special fields are provided for dates, hours, cost. If this is not the case and you want to include this info in the description, please choose:
@@ -38,7 +38,7 @@ In some parts of Micado, special fields are provided for dates, hours, cost. If 
 * **Dates**: In full or separated by dashes 05/11/2016 
 e.g. Saturday 5 November 2016 
 * **Hour**: use the structure 00:00
-* **Price**: Write euro in full. No EUR.
+* **Price**: Write **euro** in full. Do not use **EUR**.
 
 **Writing style: clear language**
 
