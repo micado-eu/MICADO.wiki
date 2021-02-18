@@ -33,14 +33,15 @@ Hide all links that are too long or have lots of extensions under a word or a gr
 ! Attention: Do not just create a link that takes the user outside the Micado app. Think carefully about whether it is relevant to the user and whether the website is accessible to vulnerable migrants.  
 
 **Typographies**
+
 In some parts of Micado, special fields are provided for dates, hours, cost. If this is not the case and you want to include this info in the description, please choose:
 
-* **Dates**: In full or separated by dashes 05/11/2016 
-e.g. Saturday 5 November 2016 
+* **Dates**: In full or separated by dashes  
+> e.g. Saturday 5 November 2016 or 05/11/2016
 * **Hour**: use the structure 00:00
 * **Price**: Write **euro** in full. Do not use **EUR**.
 
-**Writing style: clear language**
+**Writing style: use clear language**
 
 * Write actively and in the present tense.
 * Use as few auxiliary verbs as possible. 
@@ -48,7 +49,7 @@ e.g. Saturday 5 November 2016
 > **NOT**: then you could participate in **better to use**: then you take part in.
 
 
-* Write in clear language. Avoid formal language (such as present - better = now) and technical jargon. Do you have to use technical jargon? Then explain what it means.
+* Write in clear language. Avoid formal language (e.g. do not use **present**, better to use **now**) and technical jargon. Do you have to use technical jargon? Then explain what it means.
 * Do not use abbreviations.
 * Write concretely and aptly. Use precise wording. Don't say 'some', but tell how many, don't say 'some day' but give the exact time.	
 Choose simple words, try not to use words that require a language level higher then level B1. 
