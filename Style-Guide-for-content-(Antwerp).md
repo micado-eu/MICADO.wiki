@@ -31,7 +31,7 @@ Make your text scannable by subdividing it into paragraphs, sub-titles, pictures
 > Hover your mouse over the word until you see a black bar where you can add a link.
 Hide all links that are too long or have lots of extensions under a word or a group of words. 
 
-! Attention: Do not just create a link that takes the user outside the Micado app. Think carefully about whether it is relevant to the user and whether the website is accessible to vulnerable migrants.  
+**! Attention**: think carefully about whether a link is relevant to the user and whether the website is accessible to vulnerable migrants.  
 
 **Typographies**
 
