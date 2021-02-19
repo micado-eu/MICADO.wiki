@@ -19,13 +19,13 @@ Around 80% of screen readers scan a text. Only 20% read a web text word for word
 Make your text scannable by subdividing it into paragraphs, sub-titles, pictures, make important concepts bold. 
 
 * **Title**: short, clear and informative
-* **Content**: Answer as well as possible who, what, where, why and how?
+* **Content**: The **5 W's**: Answer as well as possible **who**, **what**, **where**, **why** and **how**?
 * **Paragraphs**: give only one idea per paragraph. If you change the subject, create a new paragraph.
 * **Intertitles**: make bold
 * **Enumerations**: use bullets
 * Limit to **1 level** of subtitles if possible
 * Never underline (this suggests a link) 
-* Do **not** use italics, this is very hard to read for people with less developed reading skills
+* Do **not** use italics, this is very hard to read for people with less-developed reading skills
 * Use **bold** to emphasise something
 * **Links**: In Micado you can choose to write a link to a website in full (www.xxxx.com) or to hide it under a word. (Hover your mouse over the word until you see a black bar add link.)
 Hide all links that are too long or have lots of extensions under a word or a group of words. 
