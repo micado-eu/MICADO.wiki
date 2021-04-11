@@ -44,7 +44,7 @@
 ### Deployment
 [Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
 
-[Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
+[Configure Weblate (depricated from release 1.0.0 on)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated-from-release-1.0.0-on))
 
 ### Content Collection
 [Style Guide for Content Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
