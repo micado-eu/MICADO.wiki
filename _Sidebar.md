@@ -50,6 +50,8 @@
 
 - [Configure Weblate (depricated from release 1.0.0 on)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated-from-release-1.0.0-on))
 
+- [Configure Countly](https://github.com/micado-eu/MICADO/wiki/Configure-Countly)
+
 ### Content Collection
 [Style Guide for Content Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
 
