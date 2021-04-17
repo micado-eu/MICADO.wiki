@@ -44,7 +44,7 @@
 ### Deployment
 [Quick guide](https://github.com/micado-eu/MICADO/wiki/Deployment-guide)
 
-[Deploying the project(deprecated)](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
+[Deploying the project (deprecated)](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
 
 - [Configure the Identity Server](https://github.com/micado-eu/MICADO/wiki/Configure-the-Identity-Server)
 
