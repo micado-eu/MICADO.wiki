@@ -146,6 +146,8 @@ Then in Runtime Configuration you have to set the CORS and Application Level Sec
 After saving go to Lifecycle and click on Publish.  
 
 You can then get the API key by going to the dev portal (gateway.<MY_DOMAIN>/devportal/apis), choose the API and click on Subscribe to an application -> Subscribe -> Manage App -> Api Key -> Generate.
+
+Sometimes the `SUBSCRIBE TO AN APPLICATION` button doesn't appear in the APIs page. Click on `Applications` at the top and make sure you have a `DefaultApplication` in the list, and click back to APIs page. The button should reappear.
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_1.png)
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_2.png)
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_3.png)
