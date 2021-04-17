@@ -13,7 +13,7 @@ First click on permissions for `Application/migrants_sp` in the list of roles.
 Then select the items shown below and click **save**.
 ![Adding role permissions 2](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/identity_server_permissions_2.png)
 
-## 3. Adding Tenants
+## 3. Adding the PA Tenant
 MICADO needs to have a tenant for the PA so the admin needs to create this in the Identity Server.
 This is done as shown in the picture below.
 
