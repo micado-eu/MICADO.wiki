@@ -241,3 +241,9 @@ Run the following commands in the `MICADO` folder:
 (set -a; source prod.env; set +a; docker-compose -f docker-compose-prod.yaml up -d --force-recreate data_ngo)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose-prod.yaml up -d --force-recreate data_pa)
 ```
+
+## 8. Congradulations!!!
+Now MICADO should be running on your server.
+Visit different components and check their status.
+Please be reminded that the frontend apps might create cache in your browser. It is recommended to first clean up browser cache, so you are sure that you are looking at the latest deployment results. Enjoy! 
+
