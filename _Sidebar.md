@@ -44,11 +44,11 @@
 ### Deployment
 [Deploying the project](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
 
-[Howtos: Configure the Identity Server](https://github.com/micado-eu/MICADO/wiki/Configure-the-Identity-Server)
+- [Configure the Identity Server](https://github.com/micado-eu/MICADO/wiki/Configure-the-Identity-Server)
 
-[Howtos: Configure the API manager](https://github.com/micado-eu/MICADO/wiki/Configure-the-API-manager)
+- [Configure the API manager](https://github.com/micado-eu/MICADO/wiki/Configure-the-API-manager)
 
-[Howtos: Configure Weblate (depricated from release 1.0.0 on)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated-from-release-1.0.0-on))
+- [Configure Weblate (depricated from release 1.0.0 on)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated-from-release-1.0.0-on))
 
 ### Content Collection
 [Style Guide for Content Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
