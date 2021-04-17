@@ -1,4 +1,3 @@
-# Configure the identity server
 The identity server contains the information needed to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers.
 
 ## 1. Adding the Service Provider for migrant users
