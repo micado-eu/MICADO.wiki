@@ -6,90 +6,238 @@
 - Docker and docker-compose must be installed
 - public IP address
 
-## 2. Clone the project
-First clone the deployment repository with the following command:  
-- `git clone https://github.com/micado-eu/micado_deployment`  
-- `cd micado_deployment`
-
-## 3. Create folders
-After that create some required directories and files using the following commands (you might need `sudo` for some of these commands):  
-- `mkdir -p db_data weblate_data redis_data identity-server_data/deployment identity-server_data/tenants shared_images`  
-- `chmod 777 shared_images`
-- `touch traefik/traefik-acme/acme.json`  
-- `chmod 600 traefik/traefik-acme/acme.json`
-  
-## 4. Configure `.env` file
-Edit the .env file with the configuration you need (mainly the hostnames).
-Given a target domain <MY_DOMAIN> the hostnames that should be created are:
-* migrants.<MY_DOMAIN>
-* pa.<MY_DOMAIN>
-* ngo.<MY_DOMAIN>
-* gateway.<MY_DOMAIN>
-* dashboard.<MY_DOMAIN>
-* upload.<MY_DOMAIN>
-* api.<MY_DOMAIN>
-* identity.<MY_DOMAIN>
-* monitoring.<MY_DOMAIN>
-* translate.<MY_DOMAIN>
-* git.<MY_DOMAIN>
-* portainer.<MY_DOMAIN>
-* admin.<MY_DOMAIN>
-* admin2.<MY_DOMAIN>
-* smtp.<MY_DOMAIN>
-
-## 5. Configure `prod.env` file
-Create a prod.env file with the following content (contains passwords so change them accordingly):
+## 2. Download MICADO
 ```
-WSO2_API_ADMIN_PWD=secretpassword1
-WSO2_IDENTITY_ADMIN_PWD=secretpassword2
-WSO2_IDENTITY_PWD=secretpassword3
-WSO2_SHARED_PWD=secretpassword4
-WSO2_API_PWD=secretpassword5
-MICADO_DB_PWD=secretpassword6
+mkdir MICADO
+cd MICADO
+wget https://github.com/micado-eu/micado_deployment/releases/download/<version>/micado_deployment_<version>.tar.gz
+tar -zxvf micado_deployment_<version>.tar.gz
+``` 
 
-PGADMIN_DEFAULT_PASSWORD=secretpassword7
+## 3. Configure `.env` file
+Edit the .env file with the configuration you need (mainly the hostnames).
+Below gives an example of a complete env file:
+```
+# --------- HOSTNAMES -----------
+MIGRANTS_HOSTNAME=migrants.<MY_DOMAIN>
+PA_HOSTNAME=pa.<MY_DOMAIN>
+NGO_HOSTNAME=ngo.<MY_DOMAIN>
+API_HOSTNAME=api.<MY_DOMAIN>
+GATEWAY_HOSTNAME=gateway.<MY_DOMAIN>
+DASHBOARD_HOSTNAME=dashboard.<MY_DOMAIN>
+DB_ADMIN_HOSTNAME=admin.<MY_DOMAIN>
+IDENTITY_HOSTNAME=identity.<MY_DOMAIN>
+ANALYTIC_HOSTNAME=monitoring.<MY_DOMAIN>
+TRANSLATION_HOSTNAME=translate.<MY_DOMAIN>
+GIT_HOSTNAME=git.<MY_DOMAIN>
+PORTAINER_HOSTNAME=portainer.<MY_DOMAIN>
+ROCKETCHAT_HOSTNAME=admin2.<MY_DOMAIN>
+RASA_HOSTNAME=multichatbot
+
+
+WSO2_API_ADMIN_USER=admin
+WSO2_IDENTITY_ADMIN_USER=admin
+WSO2_API_SERVICE=api_gateway
+
+WSO2_IDENTITY_USER=wso2_identity
+WSO2_IDENTITY_SCHEMA=wso2_identity
+
+WSO2_SHARED_USER=wso2_shared
+WSO2_SHARED_SCHEMA=wso2_shared
+
+WSO2_API_USER=wso2_api
+WSO2_API_SCHEMA=wso2_api
+
+MICADO_DB_USER=micadoapp
+MICADO_DB_SCHEMA=micadoapp
+
+TZ=Europe/Rome
+MICADO_GIT_URL=http://git
 
 # -------- DATABASE PART --------
-POSTGRES_PASSWORD=secretpassword8
+POSTGRES_USER=micado
+POSTGRES_DB=micado
+POSTGRES_PORT=5432
+
+
+MONGO_REPLICA_SET_NAME=rs0
 
 # -------- WEBLATE PART ----------
 # Weblate setup
-WEBLATE_ADMIN_PASSWORD=secretpassword9
+WEBLATE_DEBUG=1
+WEBLATE_LOGLEVEL=DEBUG
+WEBLATE_SITE_TITLE=weblate.micadohh.online
+WEBLATE_ADMIN_NAME=micadotransl
+WEBLATE_ADMIN_EMAIL=development@micadohh.online
+WEBLATE_SERVER_EMAIL=development@micadohh.online
+WEBLATE_DEFAULT_FROM_EMAIL=development@micadohh.online
+WEBLATE_ALLOWED_HOSTS=*
+WEBLATE_REGISTRATION_OPEN=1
+
+# Extra
+#WEBLATE_TIME_ZONE=
+#WEBLATE_MT_GOOGLE_KEY=
+#WEBLATE_SOCIAL_AUTH_GITHUB_KEY=
+#WEBLATE_SOCIAL_AUTH_GITHUB_SECRET=
+#WEBLATE_SOCIAL_AUTH_BITBUCKET_KEY=
+#WEBLATE_SOCIAL_AUTH_BITBUCKET_SECRET=
+#WEBLATE_SOCIAL_AUTH_FACEBOOK_KEY=
+#WEBLATE_SOCIAL_AUTH_FACEBOOK_SECRET=
+#WEBLATE_SOCIAL_AUTH_GOOGLE_OAUTH2_KEY=
+#WEBLATE_SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET=
+
+#WEBLATE_OFFLOAD_INDEXING=1
+#WEBLATE_GOOGLE_ANALYTICS_ID=
+#WEBLATE_ENABLE_HTTPS=1
+#WEBLATE_IP_PROXY_HEADER=HTTP_X_FORWARDED_FOR
+#WEBLATE_REQUIRE_LOGIN=1
+
+# LDAP Auth
+#WEBLATE_AUTH_LDAP_SERVER_URI=ldap://ldap.example.org
+#WEBLATE_AUTH_LDAP_USER_DN_TEMPLATE=uid=%(user)s,ou=People,dc=example,dc=net
+#WEBLATE_AUTH_LDAP_USER_ATTR_MAP=first_name:name,email:mail
 
 # PostgreSQL setup
-WEBLATE_POSTGRES_PASSWORD=secretpassword10
-WEBLATE_EMAIL_HOST_PASSWORD=secretpassword11
-GITEA_DB_PWD=secretpassword12
-MICADO_GIT_URL=http://xxxxx%40csi.it:pwd@git:3000/micadoadmin/backend.git
+WEBLATE_POSTGRES_USER=weblate
+WEBLATE_POSTGRES_HOST=micado_db
+WEBLATE_DB_SCHEMA=weblate
 
-# ------- ENV vars for javascript apps
-MICADO_API_KEY=api_key
-ROCKETCHAT_ADMIN_PWD=xxx
-ROCKETCHAT_USER=rasa_bot
-ROCKETCHAT_PASSWORD=micadobot
+# Cache setup
+# https://docs.weblate.org/en/latest/admin/install.html#production-cache
+#REDIS_HOST=cache
+#REDIS_PORT=6379
+
+# Mail server, the server has to listen on port 587 and understand TLS
+WEBLATE_EMAIL_HOST=smtp.micadohh.online
+# Do NOT use quotes here
+WEBLATE_EMAIL_HOST_USER=development@micadohh.online
+WEBLATE_EMAIL_HOST_SSL=false
+
+# Do NOT use quotes here
+
+# GitLab lab setup
+# WEBLATE_GITLAB_USERNAME=gitea
+# WEBLATE_GITLAB_HOST=
+# WEBLATE_GITLAB_TOKEN=
+
+GITEA_DB_SCHEMA=gitea
+GITEA_DB_USER=gitea
+GITEA_USERNAME=micado
+GITEA_EMAIL=development@micadohh.online
+GITEA_REPO=micado
+MICADO_TRANSLATIONS_DIR=/tmp/translations
+MICADO_ENV=prod
+
+ROCKETCHAT_ADMIN=admin
+ROCKETCHAT_ADMIN_MAIL=gioppo@csi.it
+
+ALGORITHM=aes-192-cbc
+SALT=salt
+KEY_LENGTH=24
+BUFFER_0=16
+BUFFER_1=0
+
+COUNTLY_ADMIN=micadoadm
+
+# The chosen project name in weblate.
+MICADO_WEBLATE_PROJECT=micado
+
+RASA_SCHEMA=rasa
+RASA_DB_USER=rasa
+BOT_NAME=rasa_bot
+```
+
+## 4. Configure `prod.env` file
+Create a prod.env file with the following content (contains passwords so change them accordingly):
+```
+WSO2_API_ADMIN_PWD=password
+WSO2_IDENTITY_ADMIN_PWD=password
+WSO2_IDENTITY_PWD=password
+WSO2_SHARED_PWD=password
+WSO2_API_PWD=password
+MICADO_DB_PWD=password
+
+PGADMIN_DEFAULT_PASSWORD=password
+
+# -------- DATABASE PART --------
+POSTGRES_PASSWORD=password
+
+# -------- WEBLATE PART ----------
+# Weblate setup
+WEBLATE_ADMIN_PASSWORD=password
+
+# PostgreSQL setup
+WEBLATE_POSTGRES_PASSWORD=password
+WEBLATE_EMAIL_HOST_PASSWORD=password
+GITEA_DB_PWD=password
+
+MICADO_GIT_URL=
+
+# The API key generated from the API gateway
+MICADO_API_KEY=
+
+# The api key for weblate (can be found on the user profile in weblate) 
+MICADO_WEBLATE_KEY=
+
+ROCKETCHAT_ADMIN_PWD=password
+ROCKETCHAT_USER=micado
+ROCKETCHAT_PASSWORD=password
 RESPOND_TO_LIVECHAT=true
 
-COUNTLY_MIGRANTS_APP_ID=xxx
-COUNTLY_MIGRANTS_API_KEY=xxxx
-```
-## 6. Run containers
-After that you can run the following commands to start deploying the backend - note that you need to be sure that mongo is started before running the replica init container (it configure the mongodb as a single replicaset). Only after all of this has been done countly can start otherwise you will get errors.
-```
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d micado_db mongodb balancer)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d mongo-init-replica)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d git weblate cache)
-```
-Before continuing, you have to configure weblate to enable translations. You can learn how to configure Weblate here: [Configure Weblate](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate)
+COUNTLY_ADMIN_PWD=password
+COUNTLY_MIGRANTS_APP_ID=607839a7e7545400efe1883e
+COUNTLY_MIGRANTS_API_KEY=8c46f57b2f6d28dcad200d3ea1e86e3d
+COUNTLY_PA_APP_KEY=
+COUNTLY_MIGRANTS_APP_KEY=615308d5373a7601479074c8f76978df557b6a71
+COUNTLY_NGO_APP_KEY=
 
-Then run the following commands to start the backend services:
+ALGORITHM_PASSWORD=password
+GITEA_DB_PWD=password
+GITEA_PASSWORD=password
+
+ROCKETCHAT_ADMIN_PWD=password
+
+# These values will be autogenerated in the next step - use these to replace the UUIDs in the service provider config files
+IDENTITY_SP_PA_CLIENT_ID=bELXHH3g8nvwytaSHRMWNjxe4WnD
+IDENTITY_SP_MIGRANTS_CLIENT_ID=z3U3DMlSGyKD3e2WwfKzpN4w9dpfm4ZX
+IDENTITY_SP_NGO_CLIENT_ID=nLwufdtgpsyiBAPJB8tyMg71HTYI4SiF
+
+# -- THESE 3 PASSWORDS MUST BE THE SAME
+WSO2_IDENTITY_KEYSTORE_PWD=wso2carbon
+WSO2_IDENTITY_TRUSTSTORE_PWD=wso2carbon
+WSO2_IDENTITY_CERTIFICATE_PWD=wso2carbon
+WSO2_IDENTITY_CERTIFICATE_ALIAS=micado
+
+RASA_DB_PASSWORD=password
+RASA_SECRET=micado
+RASA_BOT_PASSWORD=password
+```
+
+## 5. Run containers
+Run this command in the `MICADO` folder:
 
 ```
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
+sudo bash install_micado.sh
 ```
 
-Then run the following commands to deploy the frontend:  
+If you are not setting up MICADO for the first time, make sure cleaning up old docker containers and volumes to guarantee a fresh start.
+
+## 6. Manual configurations
+The `install_micado.sh` script creates and runs all containers necessary for MICADO to work properly and automates some configuration actions, however, some manual configuration work is still needed for particular components and you can find the guide to each of them:
+
+- [Configure the Identity Server](https://github.com/micado-eu/MICADO/wiki/Configure-the-Identity-Server)
+
+- [Configure the API manager](https://github.com/micado-eu/MICADO/wiki/Configure-the-API-manager)
+
+- [Configure Weblate (depricated)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated))
+
+- [Configure Countly](https://github.com/micado-eu/MICADO/wiki/Configure-Countly)
+
+## 7. Rebuild frontend Apps
+After configurations are finished, you have to rebuild the frontends in order for the configurations to take effect.
+Run the following commands in the `MICADO` folder:
 ```
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d nginx data_migrants data_pa data_ngo)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d dashboard)
+(set -a; source prod.env; set +a; docker-compose -f docker-compose-prod.yaml up -d --force-recreate data_migrants)
+(set -a; source prod.env; set +a; docker-compose -f docker-compose-prod.yaml up -d --force-recreate data_ngo)
+(set -a; source prod.env; set +a; docker-compose -f docker-compose-prod.yaml up -d --force-recreate data_pa)
 ```
