@@ -48,7 +48,7 @@
 
 - [Configure the API manager](https://github.com/micado-eu/MICADO/wiki/Configure-the-API-manager)
 
-- [Configure Weblate (depricated from release 1.0.0 on)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated-from-release-1.0.0-on))
+- [Configure Weblate (depricated)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated))
 
 - [Configure Countly](https://github.com/micado-eu/MICADO/wiki/Configure-Countly)
 
