@@ -42,7 +42,7 @@
 [ImageUploader](https://github.com/micado-eu/MICADO/wiki/ImageUploader)
 
 ### Deployment
-[Deployment guide](https://github.com/micado-eu/MICADO/wiki/Deployment-guide)
+[Quick guide](https://github.com/micado-eu/MICADO/wiki/Deployment-guide)
 
 [Deploying the project(deprecated)](https://github.com/micado-eu/MICADO/wiki/Deploying-the-project)
 
