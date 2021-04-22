@@ -31,9 +31,9 @@ Props:
 - maxCharLimit: Maximum number of characters allowed before showing and error. Null value means that there is no limit. Defaults to null.
   
 Using a ref, we can use the reference to call the editor methods. Available methods are:
-- getContent(): Returns the content of the editor in Markdown if the isContentHTML prop is false,
+- async getContent(): Returns the content of the editor in Markdown if the isContentHTML prop is false,
 else returns HTML.
-- getMarkdown(): Returns the content of the editor in Markdown.
+- async getMarkdown(): Returns the content of the editor in Markdown.
 - getHTML(): Returns the content of the editor in HTML.
 - setContent(content, isHTML = false): Sets the content of the editor passed as argument. The
 argument can be Markdown or HTML, depending on the isHTML argument. For example, you can get the content using:
