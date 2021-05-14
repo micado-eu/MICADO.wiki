@@ -11,7 +11,7 @@ Go to the next page and fill the text fields with the following (in the name and
 * Version: 1.0.0
 * Endpoint: http://backend:3000
 
-Then in Runtime Configuration you have to set the CORS and Application Level Security properties of the API as shown in the picture below.
+Then in Runtime Configuration you have to set the CORS and Application Level Security properties of the API as shown in the picture below, as well as add `accept-language` in Access Control Allow Headers (so add `prefer`, `apikey` and `accept-language`)
 
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_conf_v2.png)
 
