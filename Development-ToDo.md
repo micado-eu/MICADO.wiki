@@ -6,6 +6,7 @@ Technical activities
 - testing EIDAs integration
 - testing eTranslation integration
 - some monitoring of the containers state in the PA application
+- adding proper logging in application
 
 
 User testing feedback activities
