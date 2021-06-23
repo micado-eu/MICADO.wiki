@@ -7,6 +7,7 @@ Technical activities
 - testing eTranslation integration
 - some monitoring of the containers state in the PA application
 - adding proper logging in application
+- code cleanup 
 
 
 User testing feedback activities
