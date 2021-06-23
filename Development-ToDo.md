@@ -1,7 +1,7 @@
 Technical activities
 - evaluate the decommission  of WSO2 API manager and WSO2 identity server with a simpler and more integrated solution: potential evaluation of using keycloack with loopback integration and VUE integration
 - language addition (at the moment we can choose between the predefined ones, but not add a new unless having to do a set of stuff by hand)
-- update of version of framework and applications: GITEA, Weblate, Loopback, Quasar (VUE) not sure we want to pass to VUE3
+- update of version of framework and applications: GITEA (1.12.2 -> 1.14.3, Weblate (4.1.1-2 -> 4.7), Loopback (2.7.0 -> 2.16.1), Quasar (1.14.0 -> 1.15.21) (VUE) not sure we want to pass to VUE3
 - Kubernetes chart
 - testing EIDAs integration
 - testing eTranslation integration
