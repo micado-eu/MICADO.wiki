@@ -1,5 +1,5 @@
 # INDEX
-[Home](https://github.com/rosathoneick/MICADO/wiki)
+[Home](https://github.com/micado-eu/MICADO/wiki)
 
 [What is MICADO about, and whom does it target?](https://github.com/micado-eu/MICADO/wiki/What-is-MICADO-about,-and-whom-does-the-project-target%3F)
 
@@ -36,6 +36,7 @@
 [Translation flow](https://github.com/micado-eu/MICADO/wiki/Translation-flow)
 
 ### Components guides
+[MICADO components](https://github.com/micado-eu/MICADO/wiki/MICADO-components)
 
 [Glossary Editor and Glossary Editor Viewer](https://github.com/micado-eu/MICADO/wiki/Glossary-Editor-and-Glossary-Editor-Viewer)
 
