@@ -5,6 +5,8 @@ By leveraging pre-existing open-source components, the project sought to streaml
 The deployment strategy will involve employing a containerized solution, enabling scalability and facilitating straightforward deployment processes.
 
 ### Components
+The diagram shows the different platform components that will be deployed in the _universal platform_.
+![alt text](img/docker-compose.png)
 
 #### micado_db
 This component hosts a PostgreSQL database. PostgreSQL is a powerful, open-source relational database management system.

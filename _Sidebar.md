@@ -35,6 +35,9 @@
 
 [Translation flow](https://github.com/micado-eu/MICADO/wiki/Translation-flow)
 
+### Architecture
+[Architectural vision](Architectural-vision.md)
+
 ### Components guides
 [MICADO components](https://github.com/micado-eu/MICADO/wiki/MICADO-components)
 
