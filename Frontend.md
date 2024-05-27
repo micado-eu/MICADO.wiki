@@ -1,4 +1,4 @@
-Sure! Here’s the updated detailed folder structure overview, including the `api` folder with `service` and `mock` subfolders, an explanation of the new `directive` folder for Vue.js directives, and a more complete explanation of the `store` folder with namespace folders containing `actions.js`, `mutations.js`, `state.js`, and `getters.js`.
+Here is the structure of a typical MICADO's frontend project:
 
 ### Folder Structure Overview
 
