@@ -31,6 +31,7 @@
 ### Architecture
 [Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
+[GitHub Repository structure](https://github.com/micado-eu/MICADO/wiki/Git-structure)
 ### Coding information
 
 [Database changes](https://github.com/micado-eu/MICADO/wiki/Database-changes)
