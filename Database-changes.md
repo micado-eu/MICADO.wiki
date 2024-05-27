@@ -1,27 +1,73 @@
-All the changes to the database will be made by changing the structure of your local DB and then commiting the changes to the backend repository. After starting your backend container, access the DB with  your preferred DB admin tool and make the changes. You will then have to acces the DB container by typing in your terminal
-```
-docker-compose exec  micado_db bash
-```
-This command will create a bash shell inside the DB container, where you can issue commands. The next step will be making a dump of your local DB, which can be done by typing the command
-```
-pg_dump -d micado -U micado -n micadoapp -c -b --if-exists -x -O --no-tablespaces --inserts -f micado.sql
-```
-inside the container. This will create a file inside the container, called micado.sql, which contains the dump of the entire DB. Exit the container by typing `exit` and then use the following command to transfer the dump file to your host machine
-```
-docker cp backend_micado_db_1_ff9306ff5533:/micado.sql Micado_DB_Schema.sql
-```
-This will transfer the micado.sql file in your current directory and rename it Micado_DB_Schema.sql. Once you have done that, make a copy of the Micado_DB_Schema.sql.txt that can be found in the db_init folder and move it to the same location of the Micado_DB_Schema.sql you obtained from the dump. Before doing anything else, open your dump file and delete every instance of `micadoapp.`, which you can do by using the find and replace tool.
+### Updating the Database Schema
 
-**Note**: it's important to remember the dot `.` at the end of micadoapp in order to obtain the correct diffs.
- 
-You can then make the diffs between the two files by typing
-```
-diff -u Micado_DB_Schema.sql.txt Micado_DB_Schema.sql > diffs.sql
-```
-This will create a file called diffs.sql in your current directory. Now open the diffs file and you will see a minus or a plus sign at the beginning of the lines. A minus sign means that the lines have been removed, so go to the Micado_DB_Schema.sql.txt file and remove said lines, while a plus sign means that those lines have been added, so copy them and paste them in the Micado_DB_Schema.sql.txt file. 
+All changes to the database schema should be made within the backend component of the MICADO project. Follow these steps to properly make and commit these changes:
 
-**Note**: the first part of the diffs file will be filled with `ALTER TABLE IF EXISTS` or `DROP TABLE IF EXIST`, which are not needed, so be sure to skip adding this part.
+1. **Modify Local Database**
+   - Start your backend container:
+     ```sh
+     docker-compose up -d
+     ```
+   - Access the database with your preferred DB admin tool and make the necessary schema changes.
 
-Once everything is done, save the new modified Micado_DB_Schema.sql.txt file and put it in the db_init folder, overwriting the old one.
-In order to see if everything worked correctly, delete the db_data folder, recreate it and restart the container to see if the new DB has all the changes you made.
-Finally, you can commit the changes to the Micado_DB_Schema.sql.txt file to the backend repository.
+2. **Access the Database Container**
+   - Open a bash shell inside the DB container:
+     ```sh
+     docker-compose exec micado_db bash
+     ```
+
+3. **Dump the Local Database**
+   - Create a dump of your local database schema and data. This command will export the database named `micado`, using the `micado` user, including the `micadoapp` schema. The flags used are:
+     - `-d micado`: Specifies the database name.
+     - `-U micado`: Specifies the username.
+     - `-n micadoapp`: Specifies the schema name.
+     - `-c`: Includes commands to clean (drop) database objects before recreating them.
+     - `-b`: Includes large objects.
+     - `--if-exists`: Uses conditional commands to avoid errors if objects do not exist.
+     - `-x`: Disables automatic cross-references to avoid dependencies.
+     - `-O`: Ignores original object ownership.
+     - `--no-tablespaces`: Excludes tablespace information.
+     - `--inserts`: Uses INSERT statements instead of COPY for data.
+     - `-f micado.sql`: Specifies the output file.
+     ```sh
+     pg_dump -d micado -U micado -n micadoapp -c -b --if-exists -x -O --no-tablespaces --inserts -f micado.sql
+     ```
+   - This will generate a `micado.sql` file inside the container.
+
+4. **Transfer the Dump File to Host Machine**
+   - Exit the container:
+     ```sh
+     exit
+     ```
+   - Transfer the dump file to your host machine:
+     ```sh
+     docker cp backend_micado_db_1_ff9306ff5533:/micado.sql Micado_DB_Schema.sql
+     ```
+
+5. **Prepare for Diff Comparison**
+   - Make a copy of the existing `Micado_DB_Schema.sql.txt` file found in the `db_init` folder.
+   - Move this copy to the same location as the newly obtained `Micado_DB_Schema.sql` file.
+
+6. **Generate and Apply Diffs**
+   - Using the obtained dump (`Micado_DB_Schema.sql`), generate a diff of the schema using a diff program of your choice (e.g., `diff`, `Meld`, `Beyond Compare`).
+   - Remember to create two sets of changes:
+     1. **Vanilla Deployment:** This file should include all changes necessary for a fresh installation of the database.
+     2. **Patch Deployment:** This file should include only the incremental changes necessary to update an existing installation to the new schema.
+
+7. **Save and Overwrite Schema File**
+   - Save the modified `Micado_DB_Schema.sql.txt` file.
+   - Move the updated file to the `db_init` folder, overwriting the old one.
+
+8. **Test Changes**
+    - Delete the `db_data` folder to reset the database:
+      ```sh
+      rm -rf db_data
+      ```
+    - Recreate the `db_data` folder and restart the container:
+      ```sh
+      docker-compose up -d
+      ```
+
+9. **Commit Changes**
+    - Once confirmed that the new database schema works correctly, commit the changes to the `Micado_DB_Schema.sql.txt` file to the backend repository.
+
+By following these steps, you ensure that all database schema updates are properly made and integrated into the MICADO backend project, maintaining consistency and reliability.

@@ -1,29 +1,87 @@
-In order to use actions and getters we will make use of the mapActions and mapGetters functions. These are set up in a mixin called **storeMappingMixin.js**, which will take an array of getters and an array of actions and will map them to computed properties and methods  respectively. To use these in a page, first you will have to import the mixin
-```
-import storeMappingMixin from '../mixin/storeMappingMixin'
-```
-Once you have done that, you will have  to create a mixins section in your export default 
-```
-  mixins: [storeMappingMixin({
-    getters: {   
-    }, 
-    actions: { 
-    }
-  })]
-```
-To add actions or getters, you will have to use the following format
-```
-property: 'namespace/getter'
-```
-The first field must the name with which the property or method will be called in the page, while the second will be the entity's namespace, followed by the name of the action or getter you want to import.
-For example, let's say that the entity **flows** has a getter named **process**, and that we want to refer to it in the page with the computed property **processes**. The mixin code will then become
-```
+In the MICADO project, mixins are used extensively to efficiently integrate Vuex functionalities like actions and getters into Vue components. Here's a comprehensive explanation of how the **storeMappingMixin.js** is employed to streamline this integration process:
+
+### Why Use `storeMappingMixin.js` in MICADO
+
+The `storeMappingMixin.js` is a critical part of the MICADO project’s architecture. It leverages Vue's mixin functionality to simplify and standardize the way Vuex actions and getters are integrated into components. Here’s how it enhances the development workflow:
+
+1. **Centralized Vuex Integration**:
+   - The mixin centralizes the logic for mapping Vuex store actions and getters to component methods and computed properties. This reduces boilerplate and keeps component files clean and focused on their primary responsibilities.
+
+2. **Simplified Syntax**:
+   - By using the `mapActions` and `mapGetters` functions within the mixin, components can easily access Vuex store properties without manually writing the mapping logic. The mixin abstracts the complexity and allows developers to declare what they need in a declarative way.
+
+3. **Namespaced Vuex Access**:
+   - The mixin supports namespaced Vuex modules by allowing developers to specify the namespace when mapping getters and actions. This is crucial in a large project like MICADO, where state management can be modular and complex.
+
+### Detailed Usage of `storeMappingMixin.js`
+
+To utilize this mixin in a Vue component within the MICADO project, follow these steps:
+
+1. **Import the Mixin**:
+   ```javascript
+   import storeMappingMixin from '../mixin/storeMappingMixin'
+   ```
+
+2. **Integrate the Mixin in a Component**:
+   - Add the mixin to the component’s mixins array and specify the getters and actions using a straightforward configuration object:
+   ```javascript
+   export default {
+     mixins: [storeMappingMixin({
+       getters: {}, 
+       actions: {}
+     })]
+   }
+   ```
+
+3. **Configure Actions and Getters**:
+   - To map Vuex actions and getters, specify them in the mixin's configuration. Use a key-value format where the key is the alias you want to use within the component, and the value is the namespaced path to the actual Vuex getter or action:
+   ```javascript
    mixins: [storeMappingMixin({
-    getters: { 
-	processes: 'flows/process'  
+     getters: {
+       processes: 'flows/process'  // Mapping a namespaced getter
+     }, 
+     actions: {
+       fetchProcess: 'flows/fetchProcess'  // Mapping a namespaced action
+     }
+   })]
+   ```
+
+4. **Accessing Mapped Properties and Methods**:
+   - Once mapped, these Vuex properties and methods can be accessed directly in the component as if they were defined locally. This makes the code cleaner and the component easier to understand and maintain.
+
+### Example
+
+Here’s a practical example showing how a Vue component might be structured using this mixin:
+
+```javascript
+<template>
+  <div>
+    <h1>Process Details</h1>
+    <p>{{ processes }}</p>  <!-- Using the mapped getter -->
+    <button @click="fetchProcess">Reload</button>  <!-- Using the mapped action -->
+  </div>
+</template>
+
+<script>
+import storeMappingMixin from '../mixin/storeMappingMixin';
+
+export default {
+  name: 'ProcessComponent',
+  mixins: [storeMappingMixin({
+    getters: {
+      processes: 'flows/process'
     }, 
-    actions: { 
+    actions: {
+      fetchProcess: 'flows/fetchProcess'
     }
-  })]
+  })],
+  created() {
+    this.fetchProcess(); // Calling the action on component creation
+  }
+}
+</script>
 ```
-The same can be done for actions. Once this is set up, actions ad getters can be called as if they were methods and computed properties.
+
+### Conclusion
+
+By utilizing the `storeMappingMixin.js`, the MICADO project streamlines the integration of Vuex within its Vue.js components, promoting code reusability, maintainability, and scalability. This approach significantly reduces errors and improves efficiency by standardizing how state management is handled across the project.

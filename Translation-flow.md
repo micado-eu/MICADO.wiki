@@ -1,28 +1,129 @@
-The following is a brief description of how the translation flow works.
+# Explanation of the Translation Flow in MICADO Platform
 
-# Creating content
+The translation flow in the MICADO platform involves several steps, ensuring that content is properly managed, translated, and published.
 
-In order to create the content, the user will be presented with a form. The parts of the form that will be translated will have a button at the end, with three possible options:
-1. **editing**: this is the default option for new content. This options indicates that the user is editing the content, so it's not yet ready to be translated;
-2. **translatable**: this option indicates that the content is ready for translation. This option should be chosen when the user has finished editing the content;
-3. **translating**: this option is not selected by the user itself. This option will become automatically active when translatable content has been taken by Weblate and the translation is in progress.
+## Translation Flow Description
 
-Once the user has filled in the form, he can choose if the content should be published or not.
-Finally, the content will be saved.
+1. **Creating Content**
+   - Users create content using a form. The parts of the form that will be translated have a button with three options:
+     1. **Editing:** Default option for new content indicating that the user is still editing.
+     2. **Translatable:** Indicates that the content is ready for translation.
+     3. **Translating:** Automatically set when Weblate starts the translation process.
+   - After filling in the form, users can choose to publish or save the content.
 
-# Saving the content
+2. **Saving the Content**
+   - When the user clicks the save button:
+     - The content is saved in the `entity_translation` table.
+     - The base language content is also saved in the `entity_translation_prod` table, regardless of its published status.
 
-Once the user clicks on the save button, the content will be saved on the `entity_translation` table and the content's base language will also be saved on the `entity_translation_prod` table. This will happen independently from the fact that the content is published or not. 
+3. **Translating the Content**
+   - After saving, Weblate takes content in the `translatable` state from the `entity_translation` table.
+   - The state changes from `translatable` to `translating`.
+   - When translation is complete, actions depend on the published status:
+     1. **Published Content:**
+        - Translated content is saved in both `entity_translation` and `entity_translation_prod` tables.
+        - State changes to `translated`.
+        - Users can revert to the `editing` state, deleting translations from `entity_translation_prod` after a warning.
+     2. **Unpublished Content:**
+        - Translated content is saved only in `entity_translation`.
+        - State changes to `translated`.
+        - Users can revert to `editing` without warnings as no content in `entity_translation_prod` needs to be deleted.
 
-# Translating the content
-After the content has been saved, Weblate can be called to start the translation process. Weblate looks at the `entity_translation` table and takes all the content in the `translatable` state for translation. Said content will then change its state from `translatable` to `translating`. When the translation is done, there are two options, based on if the content is published or not:
-1. **the content is published**: if the content is published, Weblate will save the translated content on both the `entity_translation` and `entity_translation_prod` tables. This content will also pass into the `translated` state. Having the content into the translated state,  it is now possible for the user to return to the `editing` state. Clicking on the editing button in the form will prompt a warning, saying that going back to the editing state will delete the current translations. If the user accepts, the translations will be deleted from the `entity_translation_prod` table.
-2. **the content is not published**: if the content is not published, Weblate will save the translated content only on the `entity_translation` table. This content will also pass into the `translated` state. Having the content into the translated state, it is now possible for the user to return to the `editing` state. Returning in the editing state can be done at will and without warning, since, in this case, there is no content on the `entity_translation_prod` table that must be deleted.
+4. **Additional Behavior**
+   - Switching from unpublished to published copies translated content from `entity_translation` to `entity_translation_prod`.
+   - Switching from published to unpublished deletes content from `entity_translation_prod`.
 
-# Additional behaviour
+## Database Schema Integration
 
-To take into account the fact that the user can publish and unpublish content after its creation, we will also add the following behaviour to the published toggle:
+### Translation States
 
-1. **switching from unpublished to published**: when switching from unpublished to published, all the content in the `entity_translation` table with the `translated` state will be copied into the `entity_translation_prod` table;
-2. **switching from published to unpublished**: when switching from published to unpublished, all the content in the `entity_translation_prod` table will be deleted.
-  
+The `translationState` column tracks the progress of translations. The meanings of these states are defined in the `settings` table:
+
+```sql
+INSERT INTO settings VALUES 
+('translationState', '[{"value":0,"translation":[{"lang":"en", "state":"Editing"}, {"lang":"it", "state":"Modifica"}, {"lang":"es", "state":"Edición"}, {"lang":"de", "state":"Bearbeitung"}, {"lang":"nl", "state":"Bewerken"}]},
+                      {"value":1,"translation":[{"lang":"en", "state":"Translatable"}, {"lang":"it", "state":"Traducibile"}, {"lang":"es", "state":"Traducible"}, {"lang":"de", "state":"Übersetzbar"}, {"lang":"nl", "state":"Vertaalbaar"}]},
+                      {"value":2,"translation":[{"lang":"en", "state":"Translating"}, {"lang":"it", "state":"In traduzione"}, {"lang":"es", "state":"Traductorio"}, {"lang":"de", "state":"Übersetzen"}, {"lang":"nl", "state":"Vertalen"}]},
+                      {"value":3,"translation":[{"lang":"en", "state":"Translated"}, {"lang":"it", "state":"Tradotto"}, {"lang":"es", "state":"Traducido"}, {"lang":"de", "state":"Übersetzt"}, {"lang":"nl", "state":"Vertaald"}]}]');
+```
+
+### Draft Translations Table: `*_translation`
+
+These tables store draft translations with various states. Example structure:
+
+```sql
+CREATE TABLE document_type_translation (
+    id smallint NOT NULL,
+    lang character varying(10) NOT NULL,
+    document character varying(250),
+    description text,
+    translation_date timestamp without time zone,
+    translationState integer DEFAULT 0 NOT NULL,
+    translated boolean DEFAULT false NOT NULL
+);
+```
+
+### Production Translations Table: `*_translation_prod`
+
+These tables store finalized, production-ready translations. Example structure:
+
+```sql
+CREATE TABLE document_type_translation_prod (
+    id smallint NOT NULL,
+    lang character varying(10) NOT NULL,
+    document character varying(250),
+    description text,
+    translation_date timestamp without time zone
+);
+```
+
+## Workflow Example
+
+1. **Creating and Saving Content:**
+   - User creates a new document and saves it in `document_type_translation` with state `0` (Editing).
+   ```sql
+   INSERT INTO document_type_translation (id, lang, document, description, translation_date, translationState, translated)
+   VALUES (1, 'en', 'Passport', 'A travel document', NOW(), 0, false);
+   ```
+
+2. **Marking as Translatable:**
+   - User marks the content as ready for translation, changing the state to `1` (Translatable).
+   ```sql
+   UPDATE document_type_translation
+   SET translationState = 1
+   WHERE id = 1 AND lang = 'en';
+   ```
+
+3. **Translating Content:**
+   - Weblate starts translating the content, changing the state to `2` (Translating).
+   ```sql
+   UPDATE document_type_translation
+   SET translationState = 2
+   WHERE id = 1 AND lang = 'en';
+   ```
+
+4. **Finalizing Translation:**
+   - Once translation is complete, the state changes to `3` (Translated), and content is marked as translated.
+   ```sql
+   UPDATE document_type_translation
+   SET translationState = 3, translated = true
+   WHERE id = 1 AND lang = 'en';
+   ```
+
+5. **Publishing Content:**
+   - If the content is published, it is copied to `document_type_translation_prod`.
+   ```sql
+   INSERT INTO document_type_translation_prod (id, lang, document, description, translation_date)
+   SELECT id, lang, document, description, translation_date
+   FROM document_type_translation
+   WHERE id = 1 AND lang = 'en' AND translated = true;
+   ```
+
+6. **Unpublishing Content:**
+   - If the content is unpublished, it is removed from `document_type_translation_prod`.
+   ```sql
+   DELETE FROM document_type_translation_prod
+   WHERE id = 1 AND lang = 'en';
+   ```
+
+By following this structured workflow, the MICADO platform ensures a comprehensive and manageable translation process, from initial creation to final publication, with clear states and integration with translation tools like Weblate.
