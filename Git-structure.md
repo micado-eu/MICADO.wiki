@@ -30,4 +30,8 @@ The MICADO project, funded by the EU, involves several GitHub repositories to ma
    - **Purpose**: The quasar repository contains the Dockerfile for the development image of the frontend applications.
    - **Usage**: This repository is essential for setting up the development environment for the frontend applications of the MICADO platform. It ensures that developers have a consistent environment that matches the production setup, simplifying the development and testing process.
 
+8. **installer**:
+   - **Purpose**: The installer repository includes scripts and tools for setting up the MICADO platform. It automates the installation process, ensuring that all necessary components and dependencies are correctly installed and configured.
+   - **Usage**: This repository is used to streamline the deployment process, making it easier for new users and developers to set up the MICADO environment. It supports both development and production installations, providing a reliable and repeatable setup process.
+
 Each of these repositories is designed to address specific aspects of the MICADO project, ensuring modularity, ease of deployment, and maintenance. The project emphasizes the use of open-source components, swappability, and ease of integration to maximize adoption and sustainability. You can explore these repositories further on the [MICADO GitHub page](https://github.com/micado-eu).
