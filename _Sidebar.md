@@ -48,9 +48,6 @@
 
 [ImageUploader](https://github.com/micado-eu/MICADO/wiki/ImageUploader)
 
-### Development
-[Dev ToDo](https://github.com/micado-eu/MICADO/wiki/Development-ToDo)
-
 ### Deployment
 [Quick guide](https://github.com/micado-eu/MICADO/wiki/Deployment-guide)
 
