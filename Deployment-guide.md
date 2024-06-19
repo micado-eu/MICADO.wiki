@@ -183,12 +183,6 @@ ROCKETCHAT_USER=micado
 ROCKETCHAT_PASSWORD=password
 RESPOND_TO_LIVECHAT=true
 
-COUNTLY_ADMIN_PWD=password
-COUNTLY_MIGRANTS_APP_ID=607839a7e7545400efe1883e
-COUNTLY_MIGRANTS_API_KEY=8c46f57b2f6d28dcad200d3ea1e86e3d
-COUNTLY_PA_APP_KEY=
-COUNTLY_MIGRANTS_APP_KEY=615308d5373a7601479074c8f76978df557b6a71
-COUNTLY_NGO_APP_KEY=
 
 ALGORITHM_PASSWORD=password
 GITEA_DB_PWD=password
@@ -230,7 +224,6 @@ The `install_micado.sh` script creates and runs all containers necessary for MIC
 
 - [Configure Weblate (depricated)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated))
 
-- [Configure Countly](https://github.com/micado-eu/MICADO/wiki/Configure-Countly)
 
 ## 7. Rebuild frontend Apps
 After configurations are finished, you have to rebuild the frontends in order for the configurations to take effect.

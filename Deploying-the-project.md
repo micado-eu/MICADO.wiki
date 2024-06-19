@@ -71,7 +71,7 @@ RESPOND_TO_LIVECHAT=true
 
 ```
 ## 6. Run containers
-After that you can run the following commands to start deploying the backend - note that you need to be sure that mongo is started before running the replica init container (it configure the mongodb as a single replicaset). Only after all of this has been done countly can start otherwise you will get errors.
+After that you can run the following commands to start deploying the backend.
 ```
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d micado_db mongodb balancer)
 (set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d mongo-init-replica)
@@ -81,10 +81,6 @@ Before continuing, you have to configure weblate to enable translations. You can
 
 Then run the following commands to start the backend services:
 
-```
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d countly_api countly_frontend identity_server api_gateway data_api)
-(set -a; source prod.env; set +a; docker-compose -f docker-compose.yml up -d backend)
-```
 ## 7. Configure the identity server
 The identity server contains the information needed to enable users to login and a set of keys needed in the frontend so also this component has to be configured before starting the applications since some information will have to be placed in the prod.env file before starting the containers.
 
@@ -162,20 +158,6 @@ Sometimes the `SUBSCRIBE TO AN APPLICATION` button doesn't appear in the APIs pa
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_2.png)
 ![API manager CORS and Application Level Security configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/api_manager_subscribe_3.png)
 Once obtained edit the prod.env file, changing the MICADO_API_KEY variable with the new key.  
-
-## 9. Configure Countly
-Since application get monitored we need the client secrets also from this component before starting the applications.
-
-To do this we need to configure countly, but in this case we need to have also nginx running since the interface of Countly is proxied by it.
-
-The first time you enter the Countly service (monitoring.<YOUR_DOMAIN>) you will be asked to create an account. After creating an account and log in you have to create a new app. You will have to create an app for each  of the frontend apps (PA, migrants, CSO). For the PA and CSO applications choose Application Type Web, for the migrants app choose the Mobile Application Type. After creating each app you can configure the following prod.env variables:
-- COUNTLY_MIGRANTS_APP_ID=the app id
-- COUNTLY_MIGRANTS_API_KEY=the api key. You can get this by clicking on the top right of the screen on the user icon.
-- COUNTLY_PA_APP_KEY=the app key of the PA app
-- COUNTLY_MIGRANTS_APP_KEY=the app key of the migrants app
-- COUNTLY_NGO_APP_KEY=the app key of the CSO app
-
-![Countly Configuration](https://raw.githubusercontent.com/micado-eu/MICADO/master/img/countly_config.png)
 
 Then run the following commands to deploy the frontend:  
 ```
