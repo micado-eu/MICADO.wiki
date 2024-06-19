@@ -137,7 +137,6 @@ KEY_LENGTH=24
 BUFFER_0=16
 BUFFER_1=0
 
-COUNTLY_ADMIN=micadoadm
 
 # The chosen project name in weblate.
 MICADO_WEBLATE_PROJECT=micado

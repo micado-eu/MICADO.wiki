@@ -37,10 +37,6 @@ MICADO_DB_USER=micado_user
 MICADO_DB_SCHEMA=public
 
 ANALYTIC_HOSTNAME=analytics.local
-COUNTLY_MIGRANTS_APP_ID=app_id
-COUNTLY_MIGRANTS_API_KEY=api_key
-COUNTLY_ADMIN=admin
-COUNTLY_ADMIN_PWD=admin_password
 
 MIGRANTS_HOSTNAME=migrants.local
 PA_HOSTNAME=pa.local

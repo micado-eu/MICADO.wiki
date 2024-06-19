@@ -69,8 +69,6 @@ ROCKETCHAT_USER=rasa_bot
 ROCKETCHAT_PASSWORD=micadobot
 RESPOND_TO_LIVECHAT=true
 
-COUNTLY_MIGRANTS_APP_ID=xxx
-COUNTLY_MIGRANTS_API_KEY=xxxx
 ```
 ## 6. Run containers
 After that you can run the following commands to start deploying the backend - note that you need to be sure that mongo is started before running the replica init container (it configure the mongodb as a single replicaset). Only after all of this has been done countly can start otherwise you will get errors.
