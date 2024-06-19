@@ -66,7 +66,7 @@ The MICADO development strategy is built upon several key principles:
 
 ## Repository Structure and Development Setup
 
-The MICADO development repository is structured to facilitate easy setup and development. After executing the development setup scripts, the final directory layout will look like this:
+The MICADO development repository has been created to provide a holostic approach to the development of the platform and is structured to facilitate easy setup and development. After executing the development setup scripts, the final directory layout will look like this:
 
 ```
 micado_development/
