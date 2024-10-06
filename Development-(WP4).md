@@ -64,6 +64,9 @@ The MICADO development strategy is built upon several key principles:
 3. **Ease of Use**: Making the system accessible for both developers and end users through user-friendly interfaces and modular design.
 4. **Open Source Adoption**: Utilizing open-source technologies to avoid licensing issues, ensure code transparency, and prevent vendor lock-in.
 
+In the repository [micado-development](https://github.com/micado-eu/micado-development), the development process is structured to facilitate the creation of a comprehensive, modular, and scalable platform. The repository contains the necessary scripts and configurations to set up the development environment, including the backend, frontend applications, and supporting services.
+Refer to that repository for detailed and up-to-date instructions on setting up the development environment.
+
 ## Repository Structure and Development Setup
 
 The MICADO development repository has been created to provide a holostic approach to the development of the platform and is structured to facilitate easy setup and development. After executing the development setup scripts, the final directory layout will look like this:
@@ -260,7 +263,7 @@ To connect to the MICADO database:
 The MICADO project has created custom Docker images to facilitate development. These images include pre-installed dependencies and tools needed for developing the frontend and backend applications. Here is an example of a custom Docker image for developing Quasar-based Vue.js applications:
 
 ```Dockerfile
-FROM ode:14.21.3
+FROM node:14.21.3
 
 ENV NODE_ENV=dev
 

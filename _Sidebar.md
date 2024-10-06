@@ -22,12 +22,10 @@
 
 [Concept Integration (WP3)](https://github.com/micado-eu/MICADO/wiki/Concept-Integration) 
 
-[Development (WP4)](https://github.com/micado-eu/MICADO/wiki/Development-(WP4))
+### Development
+[Development](https://github.com/micado-eu/MICADO/wiki/Development-(WP4))
 
 
-## Development
-
-[Developing using Docker compose](https://github.com/micado-eu/MICADO/wiki/Docker-dev)
 ### Architecture
 [Architectural vision](https://github.com/micado-eu/MICADO/wiki/Architectural-vision)
 
