@@ -291,6 +291,33 @@ USER node
 - **Port Exposure**: Multiple ports (8080, 8000, and 80) are exposed to facilitate development and testing of applications.
 
 
+### CI/CD Pipeline
+All images of the MICADO platform are built using a CI/CD pipeline. This pipeline is triggered by a GitHub action and is responsible for building the Docker images and pushing them to the GitHub Container Registry.
+
+This GitHub Actions workflow is designed to streamline the process of building and publishing Docker images automatically, ensuring that any changes in the codebase are quickly integrated into a continuous delivery pipeline. Its primary purpose is to simplify the deployment of Docker images by automating the build, tag, and push operations to a container registry—in this case, GitHub Container Registry (ghcr.io). By triggering on specific branches or tags, this workflow fits into a typical DevOps pipeline, where automation reduces manual effort and increases the reliability of the deployment process.
+
+**General Overview**
+
+- **Triggering on Code Changes**: The workflow is set to run every time a change is pushed to key branches (master or 2024) or when a new version tag (e.g., v1.0, v2.1) is created. This setup is intentional, ensuring that production-level or version-specific changes automatically trigger the build and deployment process. This fits well into a development strategy where each significant push should lead to a new Docker image being created and potentially deployed.
+
+- **Environment Configuration**: Two environment variables are defined to ensure flexibility and maintainability. REGISTRY points to GitHub Container Registry, which is the destination where the Docker image will be published. IMAGE_NAME dynamically references the GitHub repository name, ensuring that the Docker image is named after the repository itself. This makes the workflow adaptable across different projects without the need to hardcode specific image names or registries.
+
+- **Building and Pushing the Docker Image**: The core of the workflow is a single job that runs on an Ubuntu machine (ubuntu-latest). After checking out the repository’s code, the job logs in to the container registry, retrieves relevant metadata (tags and labels), builds the Docker image, and pushes it to the registry.
+
+- **Extracting Metadata**: One key aspect of this workflow is the extraction of metadata such as tags and labels from the Git repository. This step is important because it allows the workflow to create meaningful, versioned Docker images. The image tags may reflect the branch, commit hash, or specific version tags like v1.0. Proper tagging is crucial in environments where different versions of an image are deployed across different stages, such as development, staging, and production.
+
+- **Automated Push to Container Registry**: Once the image is built, it is automatically pushed to the GitHub Container Registry. This is a critical aspect of DevOps and CI/CD practices, as it ensures that new images are always available for deployment without manual intervention. Automating this step helps reduce errors and speeds up the release process.
+
+_Why This Workflow is Useful_:
+
+- **Consistency and Reliability**: By automating the process of building and pushing Docker images, the workflow ensures consistency. Each time a change is made in the relevant branches, a new image is built, eliminating discrepancies between the code and the deployed containers. This makes the workflow highly reliable for deployment in production environments where consistency is key.
+
+- **Time-Saving**: Automation removes the need for developers to manually build, tag, and push Docker images. Instead, the workflow handles everything after a code push, saving time and allowing developers to focus on coding rather than infrastructure management.
+
+- **CI/CD Integration**: The workflow fits into a continuous integration and continuous delivery (CI/CD) pipeline, making it easier to roll out new features or bug fixes. As soon as code is merged into key branches or a new version is tagged, a new Docker image is built and pushed to the registry, ready for deployment. This is essential for modern development teams that prioritize rapid iterations and frequent deployments.
+
+- **Version Control Through Tags**: Tagging Docker images based on Git tags ensures that each version of the application has a corresponding Docker image. This is beneficial when you need to deploy specific versions in different environments or roll back to previous versions if an issue arises.
+
 ### Summary
 
 The MICADO platform's development approach focuses on modularity, ease of integration, and the use of open-source components. By leveraging Docker and a well-defined environment setup process, developers can quickly get started with development and ensure all services are reachable within the `micado.local` domain. This setup promotes efficient development workflows and ensures a seamless integration experience across various components of the platform.
