@@ -59,9 +59,7 @@
 
 - [Configure the API manager](https://github.com/micado-eu/MICADO/wiki/Configure-the-API-manager)
 
-- [Configure Weblate (depricated)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated))
-
-- [Configure Countly](https://github.com/micado-eu/MICADO/wiki/Configure-Countly)
+- [Configure Weblate (deprecated)](https://github.com/micado-eu/MICADO/wiki/Configuring-weblate-(depricated))
 
 ### Content Collection
 [Style Guide for Content Entries](https://github.com/micado-eu/MICADO/wiki/Style-Guide-for-content-(Antwerp))
